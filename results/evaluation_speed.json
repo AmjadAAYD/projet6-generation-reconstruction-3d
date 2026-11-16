@@ -1,0 +1,19 @@
+{
+  "protocol": "startup, checkpoint load, one negligible-LR step, 24-view eval, export",
+  "seconds": {
+    "full": [
+      7.1396861999992325,
+      6.850948799999969,
+      7.231313500000397
+    ],
+    "compact": [
+      5.993185399999675,
+      5.625119499999528,
+      5.955653400000301
+    ]
+  },
+  "median_seconds": {
+    "full": 7.1396861999992325,
+    "compact": 5.955653400000301
+  }
+}

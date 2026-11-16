@@ -1,0 +1,2049 @@
+{
+  "source_photos": 529,
+  "training": 165,
+  "test": 24,
+  "initial_points": 40000,
+  "groups": [
+    {
+      "group": 0,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0801.jpg",
+      "images": [
+        "iphone/IMG_0800.jpg",
+        "iphone/IMG_0801.jpg",
+        "iphone/IMG_0802.jpg"
+      ]
+    },
+    {
+      "group": 1,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0804.jpg",
+      "images": [
+        "iphone/IMG_0803.jpg",
+        "iphone/IMG_0804.jpg",
+        "iphone/IMG_0805.jpg"
+      ]
+    },
+    {
+      "group": 2,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0807.jpg",
+      "images": [
+        "iphone/IMG_0806.jpg",
+        "iphone/IMG_0807.jpg",
+        "iphone/IMG_0808.jpg"
+      ]
+    },
+    {
+      "group": 3,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0810.jpg",
+      "images": [
+        "iphone/IMG_0809.jpg",
+        "iphone/IMG_0810.jpg",
+        "iphone/IMG_0811.jpg"
+      ]
+    },
+    {
+      "group": 4,
+      "split": "test",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0813.jpg",
+      "images": [
+        "iphone/IMG_0812.jpg",
+        "iphone/IMG_0813.jpg",
+        "iphone/IMG_0814.jpg"
+      ]
+    },
+    {
+      "group": 5,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0816.jpg",
+      "images": [
+        "iphone/IMG_0815.jpg",
+        "iphone/IMG_0816.jpg",
+        "iphone/IMG_0817.jpg"
+      ]
+    },
+    {
+      "group": 6,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0819.jpg",
+      "images": [
+        "iphone/IMG_0818.jpg",
+        "iphone/IMG_0819.jpg",
+        "iphone/IMG_0820.jpg"
+      ]
+    },
+    {
+      "group": 7,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0822.jpg",
+      "images": [
+        "iphone/IMG_0821.jpg",
+        "iphone/IMG_0822.jpg",
+        "iphone/IMG_0823.jpg"
+      ]
+    },
+    {
+      "group": 8,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0825.jpg",
+      "images": [
+        "iphone/IMG_0824.jpg",
+        "iphone/IMG_0825.jpg",
+        "iphone/IMG_0826.jpg"
+      ]
+    },
+    {
+      "group": 9,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0828.jpg",
+      "images": [
+        "iphone/IMG_0827.jpg",
+        "iphone/IMG_0828.jpg",
+        "iphone/IMG_0829.jpg"
+      ]
+    },
+    {
+      "group": 10,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0831.jpg",
+      "images": [
+        "iphone/IMG_0830.jpg",
+        "iphone/IMG_0831.jpg",
+        "iphone/IMG_0832.jpg"
+      ]
+    },
+    {
+      "group": 11,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0834.jpg",
+      "images": [
+        "iphone/IMG_0833.jpg",
+        "iphone/IMG_0834.jpg",
+        "iphone/IMG_0835.jpg"
+      ]
+    },
+    {
+      "group": 12,
+      "split": "test",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0837.jpg",
+      "images": [
+        "iphone/IMG_0836.jpg",
+        "iphone/IMG_0837.jpg",
+        "iphone/IMG_0838.jpg"
+      ]
+    },
+    {
+      "group": 13,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0840.jpg",
+      "images": [
+        "iphone/IMG_0839.jpg",
+        "iphone/IMG_0840.jpg",
+        "iphone/IMG_0841.jpg"
+      ]
+    },
+    {
+      "group": 14,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0843.jpg",
+      "images": [
+        "iphone/IMG_0842.jpg",
+        "iphone/IMG_0843.jpg",
+        "iphone/IMG_0844.jpg"
+      ]
+    },
+    {
+      "group": 15,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0846.jpg",
+      "images": [
+        "iphone/IMG_0845.jpg",
+        "iphone/IMG_0846.jpg",
+        "iphone/IMG_0847.jpg"
+      ]
+    },
+    {
+      "group": 16,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0849.jpg",
+      "images": [
+        "iphone/IMG_0848.jpg",
+        "iphone/IMG_0849.jpg",
+        "iphone/IMG_0850.jpg"
+      ]
+    },
+    {
+      "group": 17,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0852.jpg",
+      "images": [
+        "iphone/IMG_0851.jpg",
+        "iphone/IMG_0852.jpg",
+        "iphone/IMG_0853.jpg"
+      ]
+    },
+    {
+      "group": 18,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0855.jpg",
+      "images": [
+        "iphone/IMG_0854.jpg",
+        "iphone/IMG_0855.jpg",
+        "iphone/IMG_0856.jpg"
+      ]
+    },
+    {
+      "group": 19,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0858.jpg",
+      "images": [
+        "iphone/IMG_0857.jpg",
+        "iphone/IMG_0858.jpg",
+        "iphone/IMG_0859.jpg"
+      ]
+    },
+    {
+      "group": 20,
+      "split": "test",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0861.jpg",
+      "images": [
+        "iphone/IMG_0860.jpg",
+        "iphone/IMG_0861.jpg",
+        "iphone/IMG_0862.jpg"
+      ]
+    },
+    {
+      "group": 21,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0864.jpg",
+      "images": [
+        "iphone/IMG_0863.jpg",
+        "iphone/IMG_0864.jpg",
+        "iphone/IMG_0865.jpg"
+      ]
+    },
+    {
+      "group": 22,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0867.jpg",
+      "images": [
+        "iphone/IMG_0866.jpg",
+        "iphone/IMG_0867.jpg",
+        "iphone/IMG_0868.jpg"
+      ]
+    },
+    {
+      "group": 23,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0870.jpg",
+      "images": [
+        "iphone/IMG_0869.jpg",
+        "iphone/IMG_0870.jpg",
+        "iphone/IMG_0871.jpg"
+      ]
+    },
+    {
+      "group": 24,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0873.jpg",
+      "images": [
+        "iphone/IMG_0872.jpg",
+        "iphone/IMG_0873.jpg",
+        "iphone/IMG_0874.jpg"
+      ]
+    },
+    {
+      "group": 25,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0876.jpg",
+      "images": [
+        "iphone/IMG_0875.jpg",
+        "iphone/IMG_0876.jpg",
+        "iphone/IMG_0877.jpg"
+      ]
+    },
+    {
+      "group": 26,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0879.jpg",
+      "images": [
+        "iphone/IMG_0878.jpg",
+        "iphone/IMG_0879.jpg",
+        "iphone/IMG_0880.jpg"
+      ]
+    },
+    {
+      "group": 27,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0882.jpg",
+      "images": [
+        "iphone/IMG_0881.jpg",
+        "iphone/IMG_0882.jpg",
+        "iphone/IMG_0883.jpg"
+      ]
+    },
+    {
+      "group": 28,
+      "split": "test",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0885.jpg",
+      "images": [
+        "iphone/IMG_0884.jpg",
+        "iphone/IMG_0885.jpg",
+        "iphone/IMG_0886.jpg"
+      ]
+    },
+    {
+      "group": 29,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0888.jpg",
+      "images": [
+        "iphone/IMG_0887.jpg",
+        "iphone/IMG_0888.jpg",
+        "iphone/IMG_0889.jpg"
+      ]
+    },
+    {
+      "group": 30,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0891.jpg",
+      "images": [
+        "iphone/IMG_0890.jpg",
+        "iphone/IMG_0891.jpg",
+        "iphone/IMG_0892.jpg"
+      ]
+    },
+    {
+      "group": 31,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0894.jpg",
+      "images": [
+        "iphone/IMG_0893.jpg",
+        "iphone/IMG_0894.jpg",
+        "iphone/IMG_0895.jpg"
+      ]
+    },
+    {
+      "group": 32,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0897.jpg",
+      "images": [
+        "iphone/IMG_0896.jpg",
+        "iphone/IMG_0897.jpg",
+        "iphone/IMG_0898.jpg"
+      ]
+    },
+    {
+      "group": 33,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0900.jpg",
+      "images": [
+        "iphone/IMG_0899.jpg",
+        "iphone/IMG_0900.jpg",
+        "iphone/IMG_0901.jpg"
+      ]
+    },
+    {
+      "group": 34,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0903.jpg",
+      "images": [
+        "iphone/IMG_0902.jpg",
+        "iphone/IMG_0903.jpg",
+        "iphone/IMG_0904.jpg"
+      ]
+    },
+    {
+      "group": 35,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0906.jpg",
+      "images": [
+        "iphone/IMG_0905.jpg",
+        "iphone/IMG_0906.jpg",
+        "iphone/IMG_0907.jpg"
+      ]
+    },
+    {
+      "group": 36,
+      "split": "test",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0909.jpg",
+      "images": [
+        "iphone/IMG_0908.jpg",
+        "iphone/IMG_0909.jpg",
+        "iphone/IMG_0910.jpg"
+      ]
+    },
+    {
+      "group": 37,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0912.jpg",
+      "images": [
+        "iphone/IMG_0911.jpg",
+        "iphone/IMG_0912.jpg",
+        "iphone/IMG_0913.jpg"
+      ]
+    },
+    {
+      "group": 38,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0915.jpg",
+      "images": [
+        "iphone/IMG_0914.jpg",
+        "iphone/IMG_0915.jpg",
+        "iphone/IMG_0916.jpg"
+      ]
+    },
+    {
+      "group": 39,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0918.jpg",
+      "images": [
+        "iphone/IMG_0917.jpg",
+        "iphone/IMG_0918.jpg",
+        "iphone/IMG_0919.jpg"
+      ]
+    },
+    {
+      "group": 40,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0921.jpg",
+      "images": [
+        "iphone/IMG_0920.jpg",
+        "iphone/IMG_0921.jpg",
+        "iphone/IMG_0922.jpg"
+      ]
+    },
+    {
+      "group": 41,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0924.jpg",
+      "images": [
+        "iphone/IMG_0923.jpg",
+        "iphone/IMG_0924.jpg",
+        "iphone/IMG_0925.jpg"
+      ]
+    },
+    {
+      "group": 42,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0927.jpg",
+      "images": [
+        "iphone/IMG_0926.jpg",
+        "iphone/IMG_0927.jpg",
+        "iphone/IMG_0928.jpg"
+      ]
+    },
+    {
+      "group": 43,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0930.jpg",
+      "images": [
+        "iphone/IMG_0929.jpg",
+        "iphone/IMG_0930.jpg",
+        "iphone/IMG_0931.jpg"
+      ]
+    },
+    {
+      "group": 44,
+      "split": "test",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0933.jpg",
+      "images": [
+        "iphone/IMG_0932.jpg",
+        "iphone/IMG_0933.jpg",
+        "iphone/IMG_0934.jpg"
+      ]
+    },
+    {
+      "group": 45,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0936.jpg",
+      "images": [
+        "iphone/IMG_0935.jpg",
+        "iphone/IMG_0936.jpg",
+        "iphone/IMG_0937.jpg"
+      ]
+    },
+    {
+      "group": 46,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0939.jpg",
+      "images": [
+        "iphone/IMG_0938.jpg",
+        "iphone/IMG_0939.jpg",
+        "iphone/IMG_0940.jpg"
+      ]
+    },
+    {
+      "group": 47,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0942.jpg",
+      "images": [
+        "iphone/IMG_0941.jpg",
+        "iphone/IMG_0942.jpg",
+        "iphone/IMG_0943.jpg"
+      ]
+    },
+    {
+      "group": 48,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0945.jpg",
+      "images": [
+        "iphone/IMG_0944.jpg",
+        "iphone/IMG_0945.jpg",
+        "iphone/IMG_0946.jpg"
+      ]
+    },
+    {
+      "group": 49,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0948.jpg",
+      "images": [
+        "iphone/IMG_0947.jpg",
+        "iphone/IMG_0948.jpg",
+        "iphone/IMG_0949.jpg"
+      ]
+    },
+    {
+      "group": 50,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0951.jpg",
+      "images": [
+        "iphone/IMG_0950.jpg",
+        "iphone/IMG_0951.jpg",
+        "iphone/IMG_0952.jpg"
+      ]
+    },
+    {
+      "group": 51,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0954.jpg",
+      "images": [
+        "iphone/IMG_0953.jpg",
+        "iphone/IMG_0954.jpg",
+        "iphone/IMG_0955.jpg"
+      ]
+    },
+    {
+      "group": 52,
+      "split": "test",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0957.jpg",
+      "images": [
+        "iphone/IMG_0956.jpg",
+        "iphone/IMG_0957.jpg",
+        "iphone/IMG_0958.jpg"
+      ]
+    },
+    {
+      "group": 53,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0960.jpg",
+      "images": [
+        "iphone/IMG_0959.jpg",
+        "iphone/IMG_0960.jpg",
+        "iphone/IMG_0961.jpg"
+      ]
+    },
+    {
+      "group": 54,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0963.jpg",
+      "images": [
+        "iphone/IMG_0962.jpg",
+        "iphone/IMG_0963.jpg",
+        "iphone/IMG_0964.jpg"
+      ]
+    },
+    {
+      "group": 55,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0966.jpg",
+      "images": [
+        "iphone/IMG_0965.jpg",
+        "iphone/IMG_0966.jpg",
+        "iphone/IMG_0967.jpg"
+      ]
+    },
+    {
+      "group": 56,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0969.jpg",
+      "images": [
+        "iphone/IMG_0968.jpg",
+        "iphone/IMG_0969.jpg",
+        "iphone/IMG_0970.jpg"
+      ]
+    },
+    {
+      "group": 57,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0972.jpg",
+      "images": [
+        "iphone/IMG_0971.jpg",
+        "iphone/IMG_0972.jpg",
+        "iphone/IMG_0973.jpg"
+      ]
+    },
+    {
+      "group": 58,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0975.jpg",
+      "images": [
+        "iphone/IMG_0974.jpg",
+        "iphone/IMG_0975.jpg",
+        "iphone/IMG_0976.jpg"
+      ]
+    },
+    {
+      "group": 59,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0978.jpg",
+      "images": [
+        "iphone/IMG_0977.jpg",
+        "iphone/IMG_0978.jpg",
+        "iphone/IMG_0979.jpg"
+      ]
+    },
+    {
+      "group": 60,
+      "split": "test",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0981.jpg",
+      "images": [
+        "iphone/IMG_0980.jpg",
+        "iphone/IMG_0981.jpg",
+        "iphone/IMG_0982.jpg"
+      ]
+    },
+    {
+      "group": 61,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0984.jpg",
+      "images": [
+        "iphone/IMG_0983.jpg",
+        "iphone/IMG_0984.jpg",
+        "iphone/IMG_0985.jpg"
+      ]
+    },
+    {
+      "group": 62,
+      "split": "train",
+      "camera": "iphone",
+      "representative": "iphone/IMG_0987.jpg",
+      "images": [
+        "iphone/IMG_0986.jpg",
+        "iphone/IMG_0987.jpg",
+        "iphone/IMG_0988.jpg"
+      ]
+    },
+    {
+      "group": 63,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3788.JPG",
+      "images": [
+        "nikon/DSC_3788.JPG"
+      ]
+    },
+    {
+      "group": 64,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3790.JPG",
+      "images": [
+        "nikon/DSC_3790.JPG"
+      ]
+    },
+    {
+      "group": 65,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3791.JPG",
+      "images": [
+        "nikon/DSC_3791.JPG"
+      ]
+    },
+    {
+      "group": 66,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3793.JPG",
+      "images": [
+        "nikon/DSC_3793.JPG",
+        "nikon/DSC_3794.JPG"
+      ]
+    },
+    {
+      "group": 67,
+      "split": "test",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3799.JPG",
+      "images": [
+        "nikon/DSC_3799.JPG"
+      ]
+    },
+    {
+      "group": 68,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3800.JPG",
+      "images": [
+        "nikon/DSC_3800.JPG"
+      ]
+    },
+    {
+      "group": 69,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3801.JPG",
+      "images": [
+        "nikon/DSC_3801.JPG"
+      ]
+    },
+    {
+      "group": 70,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3802.JPG",
+      "images": [
+        "nikon/DSC_3802.JPG"
+      ]
+    },
+    {
+      "group": 71,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3803.JPG",
+      "images": [
+        "nikon/DSC_3803.JPG"
+      ]
+    },
+    {
+      "group": 72,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3804.JPG",
+      "images": [
+        "nikon/DSC_3804.JPG"
+      ]
+    },
+    {
+      "group": 73,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3805.JPG",
+      "images": [
+        "nikon/DSC_3805.JPG"
+      ]
+    },
+    {
+      "group": 74,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3806.JPG",
+      "images": [
+        "nikon/DSC_3806.JPG"
+      ]
+    },
+    {
+      "group": 75,
+      "split": "test",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3807.JPG",
+      "images": [
+        "nikon/DSC_3807.JPG"
+      ]
+    },
+    {
+      "group": 76,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3808.JPG",
+      "images": [
+        "nikon/DSC_3808.JPG"
+      ]
+    },
+    {
+      "group": 77,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3809.JPG",
+      "images": [
+        "nikon/DSC_3809.JPG"
+      ]
+    },
+    {
+      "group": 78,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3810.JPG",
+      "images": [
+        "nikon/DSC_3810.JPG"
+      ]
+    },
+    {
+      "group": 79,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3811.JPG",
+      "images": [
+        "nikon/DSC_3811.JPG"
+      ]
+    },
+    {
+      "group": 80,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3812.JPG",
+      "images": [
+        "nikon/DSC_3812.JPG"
+      ]
+    },
+    {
+      "group": 81,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3814.JPG",
+      "images": [
+        "nikon/DSC_3814.JPG"
+      ]
+    },
+    {
+      "group": 82,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3815.JPG",
+      "images": [
+        "nikon/DSC_3815.JPG"
+      ]
+    },
+    {
+      "group": 83,
+      "split": "test",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3816.JPG",
+      "images": [
+        "nikon/DSC_3816.JPG"
+      ]
+    },
+    {
+      "group": 84,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3817.JPG",
+      "images": [
+        "nikon/DSC_3817.JPG"
+      ]
+    },
+    {
+      "group": 85,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3818.JPG",
+      "images": [
+        "nikon/DSC_3818.JPG"
+      ]
+    },
+    {
+      "group": 86,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3819.JPG",
+      "images": [
+        "nikon/DSC_3819.JPG"
+      ]
+    },
+    {
+      "group": 87,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3820.JPG",
+      "images": [
+        "nikon/DSC_3820.JPG"
+      ]
+    },
+    {
+      "group": 88,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3821.JPG",
+      "images": [
+        "nikon/DSC_3821.JPG"
+      ]
+    },
+    {
+      "group": 89,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3822.JPG",
+      "images": [
+        "nikon/DSC_3822.JPG"
+      ]
+    },
+    {
+      "group": 90,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3823.JPG",
+      "images": [
+        "nikon/DSC_3823.JPG"
+      ]
+    },
+    {
+      "group": 91,
+      "split": "test",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3824.JPG",
+      "images": [
+        "nikon/DSC_3824.JPG"
+      ]
+    },
+    {
+      "group": 92,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3825.JPG",
+      "images": [
+        "nikon/DSC_3825.JPG"
+      ]
+    },
+    {
+      "group": 93,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3826.JPG",
+      "images": [
+        "nikon/DSC_3826.JPG"
+      ]
+    },
+    {
+      "group": 94,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3827.JPG",
+      "images": [
+        "nikon/DSC_3827.JPG"
+      ]
+    },
+    {
+      "group": 95,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3828.JPG",
+      "images": [
+        "nikon/DSC_3828.JPG"
+      ]
+    },
+    {
+      "group": 96,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3829.JPG",
+      "images": [
+        "nikon/DSC_3829.JPG"
+      ]
+    },
+    {
+      "group": 97,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3830.JPG",
+      "images": [
+        "nikon/DSC_3830.JPG"
+      ]
+    },
+    {
+      "group": 98,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3831.JPG",
+      "images": [
+        "nikon/DSC_3831.JPG"
+      ]
+    },
+    {
+      "group": 99,
+      "split": "test",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3832.JPG",
+      "images": [
+        "nikon/DSC_3832.JPG"
+      ]
+    },
+    {
+      "group": 100,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3833.JPG",
+      "images": [
+        "nikon/DSC_3833.JPG"
+      ]
+    },
+    {
+      "group": 101,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3834.JPG",
+      "images": [
+        "nikon/DSC_3834.JPG"
+      ]
+    },
+    {
+      "group": 102,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3835.JPG",
+      "images": [
+        "nikon/DSC_3835.JPG"
+      ]
+    },
+    {
+      "group": 103,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3836.JPG",
+      "images": [
+        "nikon/DSC_3836.JPG"
+      ]
+    },
+    {
+      "group": 104,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3837.JPG",
+      "images": [
+        "nikon/DSC_3837.JPG"
+      ]
+    },
+    {
+      "group": 105,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3838.JPG",
+      "images": [
+        "nikon/DSC_3838.JPG"
+      ]
+    },
+    {
+      "group": 106,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3839.JPG",
+      "images": [
+        "nikon/DSC_3839.JPG"
+      ]
+    },
+    {
+      "group": 107,
+      "split": "test",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3841.JPG",
+      "images": [
+        "nikon/DSC_3841.JPG"
+      ]
+    },
+    {
+      "group": 108,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3842.JPG",
+      "images": [
+        "nikon/DSC_3842.JPG"
+      ]
+    },
+    {
+      "group": 109,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3843.JPG",
+      "images": [
+        "nikon/DSC_3843.JPG"
+      ]
+    },
+    {
+      "group": 110,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3844.JPG",
+      "images": [
+        "nikon/DSC_3844.JPG"
+      ]
+    },
+    {
+      "group": 111,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3845.JPG",
+      "images": [
+        "nikon/DSC_3845.JPG"
+      ]
+    },
+    {
+      "group": 112,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3847.JPG",
+      "images": [
+        "nikon/DSC_3847.JPG"
+      ]
+    },
+    {
+      "group": 113,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3848.JPG",
+      "images": [
+        "nikon/DSC_3848.JPG"
+      ]
+    },
+    {
+      "group": 114,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3850.JPG",
+      "images": [
+        "nikon/DSC_3850.JPG"
+      ]
+    },
+    {
+      "group": 115,
+      "split": "test",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3851.JPG",
+      "images": [
+        "nikon/DSC_3851.JPG"
+      ]
+    },
+    {
+      "group": 116,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3853.JPG",
+      "images": [
+        "nikon/DSC_3853.JPG"
+      ]
+    },
+    {
+      "group": 117,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3854.JPG",
+      "images": [
+        "nikon/DSC_3854.JPG"
+      ]
+    },
+    {
+      "group": 118,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3856.JPG",
+      "images": [
+        "nikon/DSC_3856.JPG"
+      ]
+    },
+    {
+      "group": 119,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3859.JPG",
+      "images": [
+        "nikon/DSC_3859.JPG"
+      ]
+    },
+    {
+      "group": 120,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3860.JPG",
+      "images": [
+        "nikon/DSC_3860.JPG"
+      ]
+    },
+    {
+      "group": 121,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3862.JPG",
+      "images": [
+        "nikon/DSC_3862.JPG"
+      ]
+    },
+    {
+      "group": 122,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3863.JPG",
+      "images": [
+        "nikon/DSC_3863.JPG"
+      ]
+    },
+    {
+      "group": 123,
+      "split": "test",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3864.JPG",
+      "images": [
+        "nikon/DSC_3864.JPG"
+      ]
+    },
+    {
+      "group": 124,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3865.JPG",
+      "images": [
+        "nikon/DSC_3865.JPG"
+      ]
+    },
+    {
+      "group": 125,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3866.JPG",
+      "images": [
+        "nikon/DSC_3866.JPG"
+      ]
+    },
+    {
+      "group": 126,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3868.JPG",
+      "images": [
+        "nikon/DSC_3868.JPG"
+      ]
+    },
+    {
+      "group": 127,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3869.JPG",
+      "images": [
+        "nikon/DSC_3869.JPG"
+      ]
+    },
+    {
+      "group": 128,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3871.JPG",
+      "images": [
+        "nikon/DSC_3871.JPG"
+      ]
+    },
+    {
+      "group": 129,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3872.JPG",
+      "images": [
+        "nikon/DSC_3872.JPG"
+      ]
+    },
+    {
+      "group": 130,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3874.JPG",
+      "images": [
+        "nikon/DSC_3874.JPG"
+      ]
+    },
+    {
+      "group": 131,
+      "split": "test",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3875.JPG",
+      "images": [
+        "nikon/DSC_3875.JPG"
+      ]
+    },
+    {
+      "group": 132,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3877.JPG",
+      "images": [
+        "nikon/DSC_3877.JPG"
+      ]
+    },
+    {
+      "group": 133,
+      "split": "train",
+      "camera": "nikon",
+      "representative": "nikon/DSC_3878.JPG",
+      "images": [
+        "nikon/DSC_3878.JPG"
+      ]
+    },
+    {
+      "group": 134,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020748.jpg",
+      "images": [
+        "oms/PA020748.jpg",
+        "oms/PA020749.jpg",
+        "oms/PA020750.jpg",
+        "oms/PA020751.jpg"
+      ]
+    },
+    {
+      "group": 135,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020752.jpg",
+      "images": [
+        "oms/PA020752.jpg"
+      ]
+    },
+    {
+      "group": 136,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020753.jpg",
+      "images": [
+        "oms/PA020753.jpg",
+        "oms/PA020754.jpg",
+        "oms/PA020755.jpg",
+        "oms/PA020756.jpg",
+        "oms/PA020757.jpg"
+      ]
+    },
+    {
+      "group": 137,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020758.jpg",
+      "images": [
+        "oms/PA020758.jpg",
+        "oms/PA020759.jpg",
+        "oms/PA020760.jpg",
+        "oms/PA020761.jpg",
+        "oms/PA020762.jpg"
+      ]
+    },
+    {
+      "group": 138,
+      "split": "test",
+      "camera": "oms",
+      "representative": "oms/PA020763.jpg",
+      "images": [
+        "oms/PA020763.jpg",
+        "oms/PA020764.jpg",
+        "oms/PA020765.jpg",
+        "oms/PA020766.jpg",
+        "oms/PA020767.jpg"
+      ]
+    },
+    {
+      "group": 139,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020768.jpg",
+      "images": [
+        "oms/PA020768.jpg",
+        "oms/PA020769.jpg",
+        "oms/PA020770.jpg",
+        "oms/PA020771.jpg",
+        "oms/PA020772.jpg"
+      ]
+    },
+    {
+      "group": 140,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020773.jpg",
+      "images": [
+        "oms/PA020773.jpg",
+        "oms/PA020774.jpg",
+        "oms/PA020775.jpg",
+        "oms/PA020776.jpg",
+        "oms/PA020777.jpg"
+      ]
+    },
+    {
+      "group": 141,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020778.jpg",
+      "images": [
+        "oms/PA020778.jpg",
+        "oms/PA020779.jpg",
+        "oms/PA020780.jpg",
+        "oms/PA020781.jpg",
+        "oms/PA020782.jpg"
+      ]
+    },
+    {
+      "group": 142,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020783.jpg",
+      "images": [
+        "oms/PA020783.jpg",
+        "oms/PA020784.jpg",
+        "oms/PA020785.jpg",
+        "oms/PA020786.jpg",
+        "oms/PA020787.jpg"
+      ]
+    },
+    {
+      "group": 143,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020788.jpg",
+      "images": [
+        "oms/PA020788.jpg",
+        "oms/PA020789.jpg",
+        "oms/PA020790.jpg",
+        "oms/PA020791.jpg",
+        "oms/PA020792.jpg"
+      ]
+    },
+    {
+      "group": 144,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020793.jpg",
+      "images": [
+        "oms/PA020793.jpg",
+        "oms/PA020794.jpg",
+        "oms/PA020795.jpg",
+        "oms/PA020796.jpg",
+        "oms/PA020797.jpg"
+      ]
+    },
+    {
+      "group": 145,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020798.jpg",
+      "images": [
+        "oms/PA020798.jpg",
+        "oms/PA020799.jpg",
+        "oms/PA020800.jpg",
+        "oms/PA020801.jpg",
+        "oms/PA020802.jpg"
+      ]
+    },
+    {
+      "group": 146,
+      "split": "test",
+      "camera": "oms",
+      "representative": "oms/PA020803.jpg",
+      "images": [
+        "oms/PA020803.jpg",
+        "oms/PA020804.jpg",
+        "oms/PA020805.jpg",
+        "oms/PA020806.jpg",
+        "oms/PA020807.jpg"
+      ]
+    },
+    {
+      "group": 147,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020808.jpg",
+      "images": [
+        "oms/PA020808.jpg",
+        "oms/PA020809.jpg",
+        "oms/PA020810.jpg",
+        "oms/PA020811.jpg",
+        "oms/PA020812.jpg"
+      ]
+    },
+    {
+      "group": 148,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020813.jpg",
+      "images": [
+        "oms/PA020813.jpg",
+        "oms/PA020814.jpg",
+        "oms/PA020815.jpg",
+        "oms/PA020816.jpg",
+        "oms/PA020817.jpg"
+      ]
+    },
+    {
+      "group": 149,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020818.jpg",
+      "images": [
+        "oms/PA020818.jpg",
+        "oms/PA020819.jpg",
+        "oms/PA020820.jpg",
+        "oms/PA020821.jpg",
+        "oms/PA020822.jpg"
+      ]
+    },
+    {
+      "group": 150,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020823.jpg",
+      "images": [
+        "oms/PA020823.jpg",
+        "oms/PA020824.jpg",
+        "oms/PA020825.jpg",
+        "oms/PA020826.jpg",
+        "oms/PA020827.jpg"
+      ]
+    },
+    {
+      "group": 151,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020828.jpg",
+      "images": [
+        "oms/PA020828.jpg",
+        "oms/PA020829.jpg",
+        "oms/PA020830.jpg",
+        "oms/PA020831.jpg",
+        "oms/PA020832.jpg"
+      ]
+    },
+    {
+      "group": 152,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020833.jpg",
+      "images": [
+        "oms/PA020833.jpg",
+        "oms/PA020834.jpg",
+        "oms/PA020835.jpg",
+        "oms/PA020836.jpg",
+        "oms/PA020837.jpg"
+      ]
+    },
+    {
+      "group": 153,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020838.jpg",
+      "images": [
+        "oms/PA020838.jpg",
+        "oms/PA020839.jpg",
+        "oms/PA020840.jpg",
+        "oms/PA020841.jpg",
+        "oms/PA020842.jpg"
+      ]
+    },
+    {
+      "group": 154,
+      "split": "test",
+      "camera": "oms",
+      "representative": "oms/PA020843.jpg",
+      "images": [
+        "oms/PA020843.jpg",
+        "oms/PA020844.jpg",
+        "oms/PA020845.jpg",
+        "oms/PA020846.jpg",
+        "oms/PA020847.jpg"
+      ]
+    },
+    {
+      "group": 155,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020848.jpg",
+      "images": [
+        "oms/PA020848.jpg",
+        "oms/PA020849.jpg",
+        "oms/PA020850.jpg",
+        "oms/PA020851.jpg",
+        "oms/PA020852.jpg"
+      ]
+    },
+    {
+      "group": 156,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020853.jpg",
+      "images": [
+        "oms/PA020853.jpg",
+        "oms/PA020854.jpg",
+        "oms/PA020855.jpg",
+        "oms/PA020856.jpg",
+        "oms/PA020857.jpg"
+      ]
+    },
+    {
+      "group": 157,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020858.jpg",
+      "images": [
+        "oms/PA020858.jpg",
+        "oms/PA020859.jpg",
+        "oms/PA020860.jpg",
+        "oms/PA020861.jpg",
+        "oms/PA020862.jpg"
+      ]
+    },
+    {
+      "group": 158,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020863.jpg",
+      "images": [
+        "oms/PA020863.jpg",
+        "oms/PA020864.jpg",
+        "oms/PA020865.jpg",
+        "oms/PA020866.jpg",
+        "oms/PA020867.jpg"
+      ]
+    },
+    {
+      "group": 159,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020868.jpg",
+      "images": [
+        "oms/PA020868.jpg",
+        "oms/PA020869.jpg",
+        "oms/PA020870.jpg",
+        "oms/PA020871.jpg",
+        "oms/PA020872.jpg"
+      ]
+    },
+    {
+      "group": 160,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020873.jpg",
+      "images": [
+        "oms/PA020873.jpg",
+        "oms/PA020874.jpg",
+        "oms/PA020875.jpg",
+        "oms/PA020876.jpg",
+        "oms/PA020877.jpg"
+      ]
+    },
+    {
+      "group": 161,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020878.jpg",
+      "images": [
+        "oms/PA020878.jpg",
+        "oms/PA020879.jpg",
+        "oms/PA020880.jpg",
+        "oms/PA020881.jpg",
+        "oms/PA020882.jpg"
+      ]
+    },
+    {
+      "group": 162,
+      "split": "test",
+      "camera": "oms",
+      "representative": "oms/PA020883.jpg",
+      "images": [
+        "oms/PA020883.jpg",
+        "oms/PA020884.jpg",
+        "oms/PA020885.jpg",
+        "oms/PA020886.jpg",
+        "oms/PA020887.jpg"
+      ]
+    },
+    {
+      "group": 163,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020888.jpg",
+      "images": [
+        "oms/PA020888.jpg",
+        "oms/PA020889.jpg",
+        "oms/PA020890.jpg",
+        "oms/PA020891.jpg",
+        "oms/PA020892.jpg"
+      ]
+    },
+    {
+      "group": 164,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020893.jpg",
+      "images": [
+        "oms/PA020893.jpg",
+        "oms/PA020894.jpg",
+        "oms/PA020895.jpg",
+        "oms/PA020896.jpg",
+        "oms/PA020897.jpg"
+      ]
+    },
+    {
+      "group": 165,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020898.jpg",
+      "images": [
+        "oms/PA020898.jpg",
+        "oms/PA020899.jpg",
+        "oms/PA020900.jpg",
+        "oms/PA020901.jpg",
+        "oms/PA020902.jpg"
+      ]
+    },
+    {
+      "group": 166,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020903.jpg",
+      "images": [
+        "oms/PA020903.jpg",
+        "oms/PA020904.jpg",
+        "oms/PA020905.jpg",
+        "oms/PA020906.jpg",
+        "oms/PA020907.jpg"
+      ]
+    },
+    {
+      "group": 167,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020908.jpg",
+      "images": [
+        "oms/PA020908.jpg",
+        "oms/PA020909.jpg",
+        "oms/PA020910.jpg",
+        "oms/PA020911.jpg",
+        "oms/PA020912.jpg"
+      ]
+    },
+    {
+      "group": 168,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020913.jpg",
+      "images": [
+        "oms/PA020913.jpg",
+        "oms/PA020914.jpg",
+        "oms/PA020915.jpg",
+        "oms/PA020916.jpg",
+        "oms/PA020917.jpg"
+      ]
+    },
+    {
+      "group": 169,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020918.jpg",
+      "images": [
+        "oms/PA020918.jpg",
+        "oms/PA020919.jpg",
+        "oms/PA020920.jpg",
+        "oms/PA020921.jpg",
+        "oms/PA020922.jpg"
+      ]
+    },
+    {
+      "group": 170,
+      "split": "test",
+      "camera": "oms",
+      "representative": "oms/PA020923.jpg",
+      "images": [
+        "oms/PA020923.jpg",
+        "oms/PA020924.jpg",
+        "oms/PA020925.jpg",
+        "oms/PA020926.jpg",
+        "oms/PA020927.jpg"
+      ]
+    },
+    {
+      "group": 171,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020928.jpg",
+      "images": [
+        "oms/PA020928.jpg",
+        "oms/PA020929.jpg",
+        "oms/PA020930.jpg",
+        "oms/PA020931.jpg",
+        "oms/PA020932.jpg"
+      ]
+    },
+    {
+      "group": 172,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020933.jpg",
+      "images": [
+        "oms/PA020933.jpg",
+        "oms/PA020934.jpg",
+        "oms/PA020935.jpg",
+        "oms/PA020936.jpg"
+      ]
+    },
+    {
+      "group": 173,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020938.jpg",
+      "images": [
+        "oms/PA020938.jpg",
+        "oms/PA020939.jpg",
+        "oms/PA020940.jpg",
+        "oms/PA020941.jpg",
+        "oms/PA020942.jpg"
+      ]
+    },
+    {
+      "group": 174,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020943.jpg",
+      "images": [
+        "oms/PA020943.jpg",
+        "oms/PA020944.jpg",
+        "oms/PA020945.jpg",
+        "oms/PA020946.jpg"
+      ]
+    },
+    {
+      "group": 175,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020948.jpg",
+      "images": [
+        "oms/PA020948.jpg",
+        "oms/PA020949.jpg",
+        "oms/PA020950.jpg",
+        "oms/PA020951.jpg",
+        "oms/PA020952.jpg"
+      ]
+    },
+    {
+      "group": 176,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020953.jpg",
+      "images": [
+        "oms/PA020953.jpg",
+        "oms/PA020954.jpg",
+        "oms/PA020955.jpg",
+        "oms/PA020956.jpg",
+        "oms/PA020957.jpg"
+      ]
+    },
+    {
+      "group": 177,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020958.jpg",
+      "images": [
+        "oms/PA020958.jpg",
+        "oms/PA020959.jpg",
+        "oms/PA020960.jpg",
+        "oms/PA020961.jpg",
+        "oms/PA020962.jpg"
+      ]
+    },
+    {
+      "group": 178,
+      "split": "test",
+      "camera": "oms",
+      "representative": "oms/PA020963.jpg",
+      "images": [
+        "oms/PA020963.jpg",
+        "oms/PA020964.jpg",
+        "oms/PA020965.jpg",
+        "oms/PA020966.jpg",
+        "oms/PA020967.jpg"
+      ]
+    },
+    {
+      "group": 179,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020968.jpg",
+      "images": [
+        "oms/PA020968.jpg",
+        "oms/PA020969.jpg",
+        "oms/PA020970.jpg",
+        "oms/PA020971.jpg",
+        "oms/PA020972.jpg"
+      ]
+    },
+    {
+      "group": 180,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020973.jpg",
+      "images": [
+        "oms/PA020973.jpg",
+        "oms/PA020974.jpg",
+        "oms/PA020975.jpg",
+        "oms/PA020976.jpg",
+        "oms/PA020977.jpg"
+      ]
+    },
+    {
+      "group": 181,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020978.jpg",
+      "images": [
+        "oms/PA020978.jpg",
+        "oms/PA020979.jpg",
+        "oms/PA020980.jpg",
+        "oms/PA020981.jpg",
+        "oms/PA020982.jpg"
+      ]
+    },
+    {
+      "group": 182,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020983.jpg",
+      "images": [
+        "oms/PA020983.jpg",
+        "oms/PA020984.jpg",
+        "oms/PA020985.jpg",
+        "oms/PA020986.jpg",
+        "oms/PA020987.jpg"
+      ]
+    },
+    {
+      "group": 183,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020988.jpg",
+      "images": [
+        "oms/PA020988.jpg",
+        "oms/PA020989.jpg",
+        "oms/PA020990.jpg",
+        "oms/PA020991.jpg",
+        "oms/PA020992.jpg"
+      ]
+    },
+    {
+      "group": 184,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA020993.jpg",
+      "images": [
+        "oms/PA020993.jpg",
+        "oms/PA020994.jpg",
+        "oms/PA020995.jpg",
+        "oms/PA020996.jpg",
+        "oms/PA020997.jpg"
+      ]
+    },
+    {
+      "group": 185,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA021008.jpg",
+      "images": [
+        "oms/PA021008.jpg",
+        "oms/PA021009.jpg",
+        "oms/PA021010.jpg",
+        "oms/PA021011.jpg",
+        "oms/PA021012.jpg"
+      ]
+    },
+    {
+      "group": 186,
+      "split": "test",
+      "camera": "oms",
+      "representative": "oms/PA021013.jpg",
+      "images": [
+        "oms/PA021013.jpg",
+        "oms/PA021014.jpg",
+        "oms/PA021015.jpg",
+        "oms/PA021016.jpg",
+        "oms/PA021017.jpg"
+      ]
+    },
+    {
+      "group": 187,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA021018.jpg",
+      "images": [
+        "oms/PA021018.jpg",
+        "oms/PA021019.jpg",
+        "oms/PA021020.jpg",
+        "oms/PA021021.jpg",
+        "oms/PA021022.jpg"
+      ]
+    },
+    {
+      "group": 188,
+      "split": "train",
+      "camera": "oms",
+      "representative": "oms/PA021023.jpg",
+      "images": [
+        "oms/PA021023.jpg",
+        "oms/PA021024.jpg",
+        "oms/PA021025.jpg",
+        "oms/PA021026.jpg",
+        "oms/PA021027.jpg"
+      ]
+    }
+  ]
+}
