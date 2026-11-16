@@ -1,0 +1,11 @@
+{
+  "name": "projet6-viewer",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "node bundle.mjs"},
+  "dependencies": {
+    "@mkkellogg/gaussian-splats-3d": "0.4.7",
+    "three": "0.170.0"
+  },
+  "devDependencies": {"esbuild": "0.28.2"}
+}

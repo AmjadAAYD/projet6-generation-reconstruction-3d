@@ -17,7 +17,7 @@ def main():
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     config = json.loads((ROOT / "configs/experiment.json").read_text(encoding="utf-8-sig"))
-    out = (args.output or ROOT / "results" / f"stone_{args.variant}").resolve()
+    out = (args.output or ROOT / "results" / f"alexander_{args.variant}").resolve()
     out.mkdir(parents=True, exist_ok=True)
     steps = str(config["steps"])
     command = [str(args.brush.resolve()), str(args.dataset.resolve()), "--total-steps", steps,

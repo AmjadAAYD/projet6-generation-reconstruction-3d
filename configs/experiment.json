@@ -4,7 +4,7 @@
   "max_image_size": 800,
   "densification_end": 5500,
   "full_max_splats": 350000,
-  "compact_max_splats": 12000,
+  "compact_max_splats": 30000,
   "full_sh_degree": 3,
   "compact_sh_degree": 1,
   "voxel_epochs": 75

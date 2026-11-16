@@ -12,8 +12,8 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--model", default="qwen3.5:9b")
     args = parser.parse_args()
-    prompt = ("En français, examine cette planche de rendus d'un spécimen de roche issus d'un unique "
-              "modèle 3DGS compact. En trois puces courtes, décris la cohérence de le spécimen "
+    prompt = ("En français, examine cette planche de rendus d'un portrait antique en marbre issus d'un unique "
+              "modèle 3DGS compact. En trois puces courtes, décris la cohérence de le portrait "
               "entre les vues et les défauts visibles. Si un détail est incertain, indique-le. "
               "N'invente aucune mesure.")
     payload = {

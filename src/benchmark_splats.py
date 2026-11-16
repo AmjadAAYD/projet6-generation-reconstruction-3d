@@ -17,7 +17,7 @@ def main():
     parser.add_argument("--full-dir", type=Path)
     args = parser.parse_args()
     config_file = Path(__file__).resolve().parents[1] / "configs/experiment.json"
-    config = json.loads(config_file.read_text())
+    config = json.loads(config_file.read_text(encoding="utf-8-sig"))
     source = args.dataset.resolve()
     results = args.results.resolve()
     work = args.scratch.resolve()
@@ -43,7 +43,7 @@ def main():
     samples = {variant: [] for variant in ("full", "compact")}
     for run in range(4):
         for variant in tuple(samples)[::(1 if run % 2 == 0 else -1)]:
-            directory = args.full_dir.resolve() if variant == "full" and args.full_dir else results / f"stone_{variant}"
+            directory = args.full_dir.resolve() if variant == "full" and args.full_dir else results / f"alexander_{variant}"
             checkpoint = directory / "export_7000.ply"
             initial = rig / "init.ply"
             initial.unlink(missing_ok=True)
@@ -73,4 +73,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

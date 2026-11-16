@@ -41,7 +41,7 @@ def main():
     args = parser.parse_args()
     data = json.loads((args.dataset / "transforms_test.json").read_text())
     variants = ("full", "compact") if args.compare else ("compact",)
-    directories = {variant: args.results / f"stone_{variant}" for variant in variants}
+    directories = {variant: args.results / f"alexander_{variant}" for variant in variants}
     if args.compare and args.full_dir:
         directories["full"] = args.full_dir
     metrics = {variant: [] for variant in variants}
@@ -61,7 +61,7 @@ def main():
             metrics[variant].append({"image": frame["file_path"], "psnr": float(psnr), "ssim": float(ssim)})
             if variant == "compact":
                 compact_render = prediction
-        if i in (0, 3, 4, 7, 8, 11):
+        if i in (0, 1, 2, 4, 5, 6):
             examples.append((stem, compact_render))
 
     summary = {}

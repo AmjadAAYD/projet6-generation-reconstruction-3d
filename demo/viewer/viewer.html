@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alexandre le Grand · 3DGS compact</title>
+<style>
+* { box-sizing: border-box; }
+html,body { margin: 0; width: 100%; height: 100%; background:#e8f1f3; color:#15252c; font: 16px system-ui,sans-serif; }
+#stage { position: absolute; inset: 0; overflow: hidden; }
+#stage canvas { display:block; }
+header { position: absolute; top: 24px; left: 24px; right:24px; pointer-events: none; }
+.panel { display: inline-block; padding: 15px 17px; background:#fafcfb; border:1px solid #bdd0d2; border-radius: 9px; pointer-events: auto; }
+h1 { font-size: 20px; margin: 0 0 3px; }
+p { margin: 0; font-size: 13px; }
+nav { display:flex; flex-wrap: wrap; gap: 7px; margin: 12px 0 10px; }
+button { border: 1px solid #a7bdbf; border-radius: 5px; background: white; padding: 7px 10px; font: inherit; font-size: 13px; cursor:pointer; }
+button[aria-pressed=true] { color:white; background:#165a60; border-color:#165a60; }
+button:focus-visible { outline: 2px solid #116779; outline-offset: 2px; }
+a { color: #164e57; }
+</style>
+<div id="stage" aria-label="Vue 3D interactive"></div>
+<header>
+  <div class="panel">
+    <h1>Alexandre le Grand</h1>
+    <p>Reconstruction 3DGS compacte · <a href="https://github.com/BritishMuseumDH/alexanderTheGreat">Daniel Pett, British Museum</a>, CC BY-NC-SA 4.0</p>
+    <nav aria-label="Angles de la caméra">
+      <button data-view="0" disabled>Vue initiale</button>
+      <button data-view="1" disabled>Angle 2</button>
+      <button data-view="2" disabled>Angle 3</button>
+      <button data-view="3" disabled>Angle 4</button>
+    </nav>
+    <p id="status" role="status">Chargement du modèle…</p>
+  </div>
+</header>
+<script id="model-data" type="application/json">__DATA__</script>
+<script>__VIEWER__</script>
+</html>

@@ -1,5 +1,5 @@
 # Relecture qualitative locale (qwen3.5:9b)
 
-- Le spécimen présente une forme globalement stable entre les vues, avec des variations mineures dues aux angles de capture.
-- Des artefacts de flou ou de déformation apparaissent sur certaines images (ex. : camera_18394792__11), suggérant des limites du rendu 3DGS dans la reconstruction fine.
-- La texture et les reflets semblent cohérents, mais certains détails superficiels sont perdus ou bruités, notamment dans les zones sombres ou mal éclairées.
+- Le portrait conserve une identité faciale reconnaissable (profil, cheveux ondulés) sur toutes les vues, malgré des niveaux de détail variables.
+- Les défauts incluent des zones floues ou pixelisées (ex. DSC05132), des artefacts de reconstruction (DSC05100, DSC05124) et une perte de texture dans certaines régions sombres.
+- L’incertitude porte sur la précision des traits fins (yeux, lèvres) dans les vues à faible résolution ou fortement dégradées.

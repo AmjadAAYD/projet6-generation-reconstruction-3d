@@ -1,4 +1,4 @@
-"""Create a short video featuring held-out Spécimen de roche renders."""
+"""Create a short video featuring held-out Alexandre le Grand renders."""
 import argparse
 import json
 from pathlib import Path
@@ -26,11 +26,11 @@ def main():
         for i, name in enumerate(names):
             canvas = Image.new("RGB", (1280, 720), (17, 24, 39))
             draw = ImageDraw.Draw(canvas)
-            draw.text((32, 18), "Spécimen de roche | Gaussian Splatting compact", font=heading, fill="white")
-            with Image.open(args.results / "stone_compact" / "eval_7000" / f"{name}.png") as image:
+            draw.text((32, 18), "Alexandre le Grand | Gaussian Splatting compact", font=heading, fill="white")
+            with Image.open(args.results / "alexander_compact" / "eval_7000" / f"{name}.png") as image:
                 image.thumbnail((870, 580), Image.Resampling.LANCZOS)
                 canvas.paste(image, ((1280 - image.width) // 2, 72))
-            draw.text((32, 677), f"Vue réservée {i + 1}/{len(names)}  |  OpsiClear NGS, CC BY 4.0", font=caption, fill="#aabacf")
+            draw.text((32, 677), f"Vue réservée {i + 1}/{len(names)}  |  Daniel Pett, British Museum, CC BY-NC-SA 4.0", font=caption, fill="#aabacf")
             rgb = np.asarray(canvas)
             for _ in range(36):
                 video.write(cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR))

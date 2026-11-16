@@ -5,5 +5,8 @@ __pycache__/
 *.ply
 *.pt
 *.zip
-results/stone_full/
-results/stone_compact/
+results/alexander_full/
+results/alexander_compact/
+demo/Alexandre_3D.html
+demo/viewer/viewer.bundle.js
+node_modules/

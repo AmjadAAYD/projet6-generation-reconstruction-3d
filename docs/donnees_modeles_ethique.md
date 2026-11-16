@@ -1,8 +1,10 @@
 # Données, modèle et éthique
 
-## Spécimen de roche OpsiClear
+## Portrait d’Alexandre le Grand
 
-Source : El Hakie et al., [OpsiClear NGS](https://huggingface.co/datasets/OpsiClear/NGS), scan `stones/scan_20250416_093245`, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Sélection régulière de 15 vues par caméra sur six caméras. Deux vues par caméra sont réservées, soit 78 vues d'entraînement et 12 d'évaluation. La planche de contrôle montre un spécimen opaque et texturé, un fond clair simple et aucune personne visible. Les 90 photos et leurs références COLMAP sont les seules données téléchargées. Le manifeste enregistre les noms et les partitions. Les points d'initialisation sont observés au moins deux fois dans le sous-ensemble d'entraînement. Les poses et le nuage source sont fournis par l'auteur et ont été estimés sur le scan complet.
+Photos et masques de Daniel Pett, British Museum, droits Trustees of the British Museum. Source : [BritishMuseumDH/alexanderTheGreat](https://github.com/BritishMuseumDH/alexanderTheGreat), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Les rendus dérivés du portrait sont distribués sous cette même licence. Les photos et le modèle de référence du musée restent hors du dépôt du projet.
+
+Les 57 images sont des photos réelles. Les masques officiels excluent les visiteurs, les autres œuvres et le décor de la galerie. Les masques sont mis dans la même orientation que les photos. Le fond gris uniforme est ajouté avant l'étalonnage COLMAP. Un seul modèle a enregistré 53 photos, dont 46 d'entraînement et 7 réservées. Les quatre vues non enregistrées sont exclues des expériences. Le SfM utilise toutes les vues enregistrées. L'initialisation de 3DGS retient des points ayant au moins deux observations dans les vues d'entraînement. Les scores mesurent donc le rendu de vues réservées dont les poses sont connues.
 
 ## ModelNet10
 
@@ -12,7 +14,7 @@ Source : Zhirong Wu et al., [3D ShapeNets / Princeton ModelNet](https://modelnet
 
 VAE conditionnel PyTorch, latent gaussien de 16 dimensions, surface voxelisée à 16³. L'entraînement minimise une perte de reconstruction binaire pondérée et une pénalité KL. Le décodeur échantillonne des formes par classe. Les formes ne sont pas des CAD utilisables pour la fabrication. Les petits éléments peuvent disparaître avec la voxelisation.
 
-Reconstruction Gaussian Splatting Brush v0.3.0, [outil amont et licence](https://github.com/ArthurBrussee/brush). La reconstruction représente aussi une partie de l'arrière-plan. Les ombres et la variation de teinte du fond peuvent dégrader la cohérence entre vues. Le modèle compact utilise une limite de densification plus basse et des harmoniques sphériques de degré 1 au lieu de 3.
+Reconstruction Gaussian Splatting Brush v0.3.0, [outil amont et licence](https://github.com/ArthurBrussee/brush). La reconstruction représente aussi une partie de l'arrière-plan. La face arrière est nettement plus sombre sur plusieurs captures. La couleur et la texture sont évaluées par rapport au jeu de photographies masquées. Le modèle compact utilise une limite de densification plus basse et des harmoniques sphériques de degré 1 au lieu de 3.
 
 ## Relecture Qwen
 
