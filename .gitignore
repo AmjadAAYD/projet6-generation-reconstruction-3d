@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.ply
+*.pt
+*.zip
+results/valiant_full/
+results/valiant_compact/

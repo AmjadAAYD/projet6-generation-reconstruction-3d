@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "steps": 7000,
+  "max_image_size": 800,
+  "densification_end": 5500,
+  "full_max_splats": 350000,
+  "compact_max_splats": 90000,
+  "voxel_epochs": 75
+}

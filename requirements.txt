@@ -1,0 +1,10 @@
+numpy
+Pillow>=10.1
+pycolmap==4.2.1
+torch>=2.7
+trimesh==5.2.1
+matplotlib
+scikit-image
+opencv-python
+nbformat
+reportlab

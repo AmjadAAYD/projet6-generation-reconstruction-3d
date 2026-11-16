@@ -1,0 +1,72 @@
+"""Compare Gaussian models on the same images and make a visual summary."""
+import argparse
+import json
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+from PIL import Image
+from skimage.metrics import peak_signal_noise_ratio, structural_similarity
+
+
+def ply_size(path):
+    with path.open("rb") as ply:
+        for line in ply:
+            if line.startswith(b"element vertex "):
+                return int(line.split()[-1]), path.stat().st_size
+            if line == b"end_header\n":
+                break
+    raise ValueError(f"No vertex count: {path}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("dataset", type=Path)
+    parser.add_argument("results", type=Path)
+    parser.add_argument("--step", default="7000")
+    args = parser.parse_args()
+    data = json.loads((args.dataset / "transforms_test.json").read_text())
+    variants = ("full", "compact")
+    metrics = {variant: [] for variant in variants}
+    examples = []
+    for i, frame in enumerate(data["frames"]):
+        source = args.dataset / frame["file_path"]
+        row = []
+        stem = source.stem
+        for variant in variants:
+            render = args.results / f"valiant_{variant}" / f"eval_{args.step}" / (stem + ".png")
+            with Image.open(render) as picture:
+                prediction = np.asarray(picture.convert("RGB"))
+                with Image.open(source) as ref:
+                    reference = np.asarray(ref.convert("RGB").resize(picture.size, Image.Resampling.LANCZOS))
+            psnr = peak_signal_noise_ratio(reference, prediction, data_range=255)
+            ssim = structural_similarity(reference, prediction, data_range=255, channel_axis=-1)
+            metrics[variant].append({"image": frame["file_path"], "psnr": float(psnr), "ssim": float(ssim)})
+            row.append(prediction)
+        if i in (1, 10, 20):
+            examples.append((stem, [reference, *row]))
+
+    summary = {}
+    for variant, records in metrics.items():
+        ply = args.results / f"valiant_{variant}" / f"export_{args.step}.ply"
+        count, bytes_on_disk = ply_size(ply)
+        summary[variant] = {"views": len(records), "gaussians": count, "bytes": bytes_on_disk,
+                            "psnr": float(np.mean([x["psnr"] for x in records])),
+                            "ssim": float(np.mean([x["ssim"] for x in records]))}
+    summary["reduction_bytes_pct"] = 100 * (1 - summary["compact"]["bytes"] / summary["full"]["bytes"])
+    (args.results / "reconstruction_metrics.json").write_text(json.dumps({"summary": summary, "views": metrics}, indent=2))
+    fig, axes = plt.subplots(3, 3, figsize=(11, 8), layout="constrained")
+    for row, (name, pictures) in enumerate(examples):
+        for col, picture in enumerate(pictures):
+            ax = axes[row, col]
+            ax.imshow(picture)
+            ax.set_title(("Photo", "3DGS standard", "3DGS compact")[col] + f" | {name}" if col == 0 else ("Photo", "3DGS standard", "3DGS compact")[col])
+            ax.set_axis_off()
+    fig.savefig(args.results / "reconstruction.png", dpi=160)
+    print(json.dumps(summary, indent=2))
+
+
+if __name__ == "__main__":
+    main()
