@@ -9,19 +9,19 @@ Installer les dépendances avec `pip install -r requirements.txt`. Télécharger
 ```powershell
 python data/download_valiant.py ../data --archive chemin/valiant_colmap.zip
 python src/prepare_valiant.py ../data/valiant ../valiant_prepare
-python src/train_splats.py chemin/brush_app.exe ../valiant_prepare full
 python src/train_splats.py chemin/brush_app.exe ../valiant_prepare compact
 python src/evaluate_splats.py ../valiant_prepare results
-python src/benchmark_splats.py chemin/brush_app.exe ../valiant_prepare results ../benchmark
 python data/download_modelnet.py ../data/modelnet
 python src/train_voxels.py ../data/modelnet results/voxels
 python demo/create_video.py ../valiant_prepare results demo/valiant.mp4
 python demo/qwen_review.py results/reconstruction.png results/qwen_review.md
 ```
 
-Lancer `brush_app.exe --with-viewer results/valiant_compact/export_7000.ply` pour explorer librement la scène. La vidéo montre des rendus de vues réservées. Le script Qwen utilise l'API locale d'Ollama et le modèle `qwen3.5:9b`.
+Lancer `brush_app.exe --with-viewer results/valiant_compact/export_7000.ply` pour explorer librement la scène. La planche et la vidéo montrent uniquement des rendus du modèle compact sur des vues réservées. Le script Qwen utilise l'API locale d'Ollama et le modèle `qwen3.5:9b`.
 
 ## Données et résultats
+
+Les chiffres de référence standard sont conservés dans les résultats JSON. Le dépôt présente les rendus et la démonstration du modèle compact.
 
 - **Valiant.** 529 JPEGs, 189 groupes de prise de vue, 165 représentants pour l'entraînement et 24 pour l'évaluation. Les deux variantes utilisent les mêmes images, le même nombre d'itérations et la même résolution maximale de 800 px.
 - **ModelNet10.** 600 maillages de chaises et de tables, dont 500 d'entraînement et 100 réservés, convertis en voxels de surface 16³. Le VAE génère 32 exemples par catégorie.

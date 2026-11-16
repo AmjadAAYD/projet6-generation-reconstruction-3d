@@ -21,19 +21,30 @@ def ply_size(path):
     raise ValueError(f"No vertex count: {path}")
 
 
+def compact_gallery(examples, destination):
+    fig, axes = plt.subplots(2, 3, figsize=(11, 6.1), layout="constrained")
+    for ax, (name, picture) in zip(axes.flat, examples):
+        ax.imshow(picture)
+        ax.set_title(name)
+        ax.set_axis_off()
+    fig.savefig(destination, dpi=160)
+    plt.close(fig)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("dataset", type=Path)
     parser.add_argument("results", type=Path)
     parser.add_argument("--step", default="7000")
+    parser.add_argument("--compare", action="store_true", help="Recompute both numeric benchmarks")
     args = parser.parse_args()
     data = json.loads((args.dataset / "transforms_test.json").read_text())
-    variants = ("full", "compact")
+    variants = ("full", "compact") if args.compare else ("compact",)
     metrics = {variant: [] for variant in variants}
     examples = []
     for i, frame in enumerate(data["frames"]):
         source = args.dataset / frame["file_path"]
-        row = []
+        compact_render = None
         stem = source.stem
         for variant in variants:
             render = args.results / f"valiant_{variant}" / f"eval_{args.step}" / (stem + ".png")
@@ -44,9 +55,10 @@ def main():
             psnr = peak_signal_noise_ratio(reference, prediction, data_range=255)
             ssim = structural_similarity(reference, prediction, data_range=255, channel_axis=-1)
             metrics[variant].append({"image": frame["file_path"], "psnr": float(psnr), "ssim": float(ssim)})
-            row.append(prediction)
-        if i in (1, 10, 20):
-            examples.append((stem, [reference, *row]))
+            if variant == "compact":
+                compact_render = prediction
+        if i in (1, 4, 10, 14, 17, 20):
+            examples.append((stem, compact_render))
 
     summary = {}
     for variant, records in metrics.items():
@@ -55,16 +67,11 @@ def main():
         summary[variant] = {"views": len(records), "gaussians": count, "bytes": bytes_on_disk,
                             "psnr": float(np.mean([x["psnr"] for x in records])),
                             "ssim": float(np.mean([x["ssim"] for x in records]))}
-    summary["reduction_bytes_pct"] = 100 * (1 - summary["compact"]["bytes"] / summary["full"]["bytes"])
-    (args.results / "reconstruction_metrics.json").write_text(json.dumps({"summary": summary, "views": metrics}, indent=2))
-    fig, axes = plt.subplots(3, 3, figsize=(11, 8), layout="constrained")
-    for row, (name, pictures) in enumerate(examples):
-        for col, picture in enumerate(pictures):
-            ax = axes[row, col]
-            ax.imshow(picture)
-            ax.set_title(("Photo", "3DGS standard", "3DGS compact")[col] + f" | {name}" if col == 0 else ("Photo", "3DGS standard", "3DGS compact")[col])
-            ax.set_axis_off()
-    fig.savefig(args.results / "reconstruction.png", dpi=160)
+    if args.compare:
+        summary["reduction_bytes_pct"] = 100 * (1 - summary["compact"]["bytes"] / summary["full"]["bytes"])
+    name = "reconstruction_metrics.json" if args.compare else "compact_metrics.json"
+    (args.results / name).write_text(json.dumps({"summary": summary, "views": metrics}, indent=2))
+    compact_gallery(examples, args.results / "reconstruction.png")
     print(json.dumps(summary, indent=2))
 
 

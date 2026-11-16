@@ -12,10 +12,10 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--model", default="qwen3.5:9b")
     args = parser.parse_args()
-    prompt = ("En français, examine cette planche de trois lignes. Les colonnes montrent "
-              "la photo de référence, le rendu 3DGS standard puis le rendu compact. "
-              "En trois puces courtes, décris les défauts visibles et compare les deux rendus. "
-              "Si un détail est incertain, indique-le. N'invente aucune mesure.")
+    prompt = ("En français, examine cette planche de rendus d'une voiture issus d'un unique "
+              "modèle 3DGS compact. En trois puces courtes, décris la cohérence de la voiture "
+              "entre les vues et les défauts visibles. Si un détail est incertain, indique-le. "
+              "N'invente aucune mesure.")
     payload = {
         "model": args.model, "stream": False, "think": False, "keep_alive": 0,
         "messages": [{"role": "user", "content": prompt,

@@ -1,10 +1,8 @@
-param(
-    [string]$Brush = (Join-Path $PSScriptRoot '..\..\..\work\brush\brush_app.exe'),
-    [ValidateSet('compact', 'full')]
-    [string]$Modele = 'compact'
+﻿param(
+    [string]$Brush = (Join-Path $PSScriptRoot '..\..\..\work\brush\brush_app.exe')
 )
 
-$checkpoint = Join-Path $PSScriptRoot "..\results\valiant_$Modele\export_7000.ply"
+$checkpoint = Join-Path $PSScriptRoot "..\results\valiant_compact\export_7000.ply"
 if (-not (Test-Path -LiteralPath $Brush -PathType Leaf)) {
     throw "Binaire Brush 0.3.0 introuvable. Indiquer son chemin avec -Brush."
 }
