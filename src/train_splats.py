@@ -17,12 +17,13 @@ def main():
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     config = json.loads((ROOT / "configs/experiment.json").read_text(encoding="utf-8-sig"))
-    out = (args.output or ROOT / "results" / f"valiant_{args.variant}").resolve()
+    out = (args.output or ROOT / "results" / f"stone_{args.variant}").resolve()
     out.mkdir(parents=True, exist_ok=True)
     steps = str(config["steps"])
     command = [str(args.brush.resolve()), str(args.dataset.resolve()), "--total-steps", steps,
                "--max-resolution", str(config["max_image_size"]), "--max-splats",
-               str(config[f"{args.variant}_max_splats"]), "--growth-stop-iter",
+               str(config[f"{args.variant}_max_splats"]), "--sh-degree",
+               str(config[f"{args.variant}_sh_degree"]), "--growth-stop-iter",
                str(config["densification_end"]), "--eval-every", steps, "--eval-save-to-disk",
                "--export-every", steps, "--export-path", str(out), "--seed", str(config["seed"])]
     start = time.perf_counter()

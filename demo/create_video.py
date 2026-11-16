@@ -1,4 +1,4 @@
-"""Create a short video featuring held-out Valiant renders."""
+"""Create a short video featuring held-out Spécimen de roche renders."""
 import argparse
 import json
 from pathlib import Path
@@ -15,8 +15,7 @@ def main():
     parser.add_argument("destination", type=Path)
     args = parser.parse_args()
     frames = json.loads((args.prepared / "transforms_test.json").read_text())["frames"]
-    # Follow the original Nikon capture order for a consistent image format.
-    names = [Path(frame["file_path"]).stem for frame in frames if "/nikon/" in frame["file_path"]]
+    names = [Path(frame["file_path"]).stem for frame in frames]
     args.destination.parent.mkdir(parents=True, exist_ok=True)
     video = cv2.VideoWriter(str(args.destination), cv2.VideoWriter_fourcc(*"mp4v"), 24, (1280, 720))
     if not video.isOpened():
@@ -27,11 +26,11 @@ def main():
         for i, name in enumerate(names):
             canvas = Image.new("RGB", (1280, 720), (17, 24, 39))
             draw = ImageDraw.Draw(canvas)
-            draw.text((32, 18), "Valiant | Gaussian Splatting compact", font=heading, fill="white")
-            with Image.open(args.results / "valiant_compact" / "eval_7000" / f"{name}.png") as image:
+            draw.text((32, 18), "Spécimen de roche | Gaussian Splatting compact", font=heading, fill="white")
+            with Image.open(args.results / "stone_compact" / "eval_7000" / f"{name}.png") as image:
                 image.thumbnail((870, 580), Image.Resampling.LANCZOS)
                 canvas.paste(image, ((1280 - image.width) // 2, 72))
-            draw.text((32, 677), f"Vue réservée {i + 1}/{len(names)}  |  NVIDIA PPISP, CC BY 4.0", font=caption, fill="#aabacf")
+            draw.text((32, 677), f"Vue réservée {i + 1}/{len(names)}  |  OpsiClear NGS, CC BY 4.0", font=caption, fill="#aabacf")
             rgb = np.asarray(canvas)
             for _ in range(36):
                 video.write(cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR))

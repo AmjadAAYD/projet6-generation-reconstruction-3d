@@ -12,8 +12,8 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--model", default="qwen3.5:9b")
     args = parser.parse_args()
-    prompt = ("En français, examine cette planche de rendus d'une voiture issus d'un unique "
-              "modèle 3DGS compact. En trois puces courtes, décris la cohérence de la voiture "
+    prompt = ("En français, examine cette planche de rendus d'un spécimen de roche issus d'un unique "
+              "modèle 3DGS compact. En trois puces courtes, décris la cohérence de le spécimen "
               "entre les vues et les défauts visibles. Si un détail est incertain, indique-le. "
               "N'invente aucune mesure.")
     payload = {
@@ -27,8 +27,9 @@ def main():
     with urlopen(request, timeout=180) as response:
         result = json.load(response)
     assert result.get("done") and result["message"]["content"].strip()
+    review = "\n".join(line.rstrip() for line in result["message"]["content"].strip().splitlines())
     args.output.write_text(f"# Relecture qualitative locale ({args.model})\n\n"
-                           + result["message"]["content"].strip() + "\n", encoding="utf-8")
+                           + review + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

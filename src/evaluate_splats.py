@@ -37,9 +37,13 @@ def main():
     parser.add_argument("results", type=Path)
     parser.add_argument("--step", default="7000")
     parser.add_argument("--compare", action="store_true", help="Recompute both numeric benchmarks")
+    parser.add_argument("--full-dir", type=Path)
     args = parser.parse_args()
     data = json.loads((args.dataset / "transforms_test.json").read_text())
     variants = ("full", "compact") if args.compare else ("compact",)
+    directories = {variant: args.results / f"stone_{variant}" for variant in variants}
+    if args.compare and args.full_dir:
+        directories["full"] = args.full_dir
     metrics = {variant: [] for variant in variants}
     examples = []
     for i, frame in enumerate(data["frames"]):
@@ -47,7 +51,7 @@ def main():
         compact_render = None
         stem = source.stem
         for variant in variants:
-            render = args.results / f"valiant_{variant}" / f"eval_{args.step}" / (stem + ".png")
+            render = directories[variant] / f"eval_{args.step}" / (stem + ".png")
             with Image.open(render) as picture:
                 prediction = np.asarray(picture.convert("RGB"))
                 with Image.open(source) as ref:
@@ -57,12 +61,12 @@ def main():
             metrics[variant].append({"image": frame["file_path"], "psnr": float(psnr), "ssim": float(ssim)})
             if variant == "compact":
                 compact_render = prediction
-        if i in (1, 4, 10, 14, 17, 20):
+        if i in (0, 3, 4, 7, 8, 11):
             examples.append((stem, compact_render))
 
     summary = {}
     for variant, records in metrics.items():
-        ply = args.results / f"valiant_{variant}" / f"export_{args.step}.ply"
+        ply = directories[variant] / f"export_{args.step}.ply"
         count, bytes_on_disk = ply_size(ply)
         summary[variant] = {"views": len(records), "gaussians": count, "bytes": bytes_on_disk,
                             "psnr": float(np.mean([x["psnr"] for x in records])),

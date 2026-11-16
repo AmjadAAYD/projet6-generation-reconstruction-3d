@@ -1,19 +1,20 @@
 {
-  "protocol": "startup, checkpoint load, one negligible-LR step, 24-view eval, export",
+  "views": 12,
+  "protocol": "startup, checkpoint load, one negligible-LR step, held-out view eval, export",
   "seconds": {
     "full": [
-      7.1396861999992325,
-      6.850948799999969,
-      7.231313500000397
+      1.7952206999998452,
+      1.733321500000784,
+      1.8856314000004204
     ],
     "compact": [
-      5.993185399999675,
-      5.625119499999528,
-      5.955653400000301
+      1.7392203999997946,
+      1.5747551999993448,
+      1.79700800000046
     ]
   },
   "median_seconds": {
-    "full": 7.1396861999992325,
-    "compact": 5.955653400000301
+    "full": 1.7952206999998452,
+    "compact": 1.7392203999997946
   }
 }

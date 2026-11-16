@@ -1,5 +1,5 @@
 # Relecture qualitative locale (qwen3.5:9b)
 
-- La voiture conserve une forme globale cohérente (berline 4 portes, couleur beige/orange) sur toutes les vues, mais avec des variations de taille et d’échelle entre les images.  
-- Les détails comme la grille avant, les phares, les jantes et les lignes de carrosserie sont reconnaissables, bien que certains soient flous ou déformés selon l’angle et la qualité du rendu.  
-- Des artefacts de génération (flou, distorsion, ombres incohérentes) apparaissent notamment sur les bords des images et dans le fond, suggérant une reconstruction imparfaite à partir d’un seul modèle 3DGS compact.
+- Le spécimen présente une forme globalement stable entre les vues, avec des variations mineures dues aux angles de capture.
+- Des artefacts de flou ou de déformation apparaissent sur certaines images (ex. : camera_18394792__11), suggérant des limites du rendu 3DGS dans la reconstruction fine.
+- La texture et les reflets semblent cohérents, mais certains détails superficiels sont perdus ou bruités, notamment dans les zones sombres ou mal éclairées.

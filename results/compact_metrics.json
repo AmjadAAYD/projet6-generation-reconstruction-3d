@@ -1,134 +1,74 @@
 {
   "summary": {
     "compact": {
-      "views": 24,
-      "gaussians": 90000,
-      "bytes": 21241550,
-      "psnr": 17.061728212358343,
-      "ssim": 0.6218163552696457
+      "views": 12,
+      "gaussians": 12000,
+      "bytes": 1104651,
+      "psnr": 30.116017019644023,
+      "ssim": 0.9750023819178008
     }
   },
   "views": {
     "compact": [
       {
-        "image": "images/iphone/IMG_0813.jpg",
-        "psnr": 18.74525876026052,
-        "ssim": 0.6899924503493865
+        "image": "images/camera_18162638__11.jpg",
+        "psnr": 32.42979764254042,
+        "ssim": 0.9838001387878671
       },
       {
-        "image": "images/iphone/IMG_0837.jpg",
-        "psnr": 15.820894524810196,
-        "ssim": 0.6248945581641757
+        "image": "images/camera_18162638__28.jpg",
+        "psnr": 33.77461928075786,
+        "ssim": 0.981541546417223
       },
       {
-        "image": "images/iphone/IMG_0861.jpg",
-        "psnr": 20.96736198464969,
-        "ssim": 0.6693151883356737
+        "image": "images/camera_18394785__11.jpg",
+        "psnr": 35.59590676517657,
+        "ssim": 0.9891148318359281
       },
       {
-        "image": "images/iphone/IMG_0885.jpg",
-        "psnr": 17.587445552694334,
-        "ssim": 0.5557919746038112
+        "image": "images/camera_18394785__28.jpg",
+        "psnr": 35.636416278667554,
+        "ssim": 0.9836020370267633
       },
       {
-        "image": "images/iphone/IMG_0909.jpg",
-        "psnr": 19.860198681281044,
-        "ssim": 0.5689184869177463
+        "image": "images/camera_18394792__11.jpg",
+        "psnr": 26.117768904440336,
+        "ssim": 0.9646304098139162
       },
       {
-        "image": "images/iphone/IMG_0933.jpg",
-        "psnr": 19.002892376781848,
-        "ssim": 0.5736118654093195
+        "image": "images/camera_18394792__28.jpg",
+        "psnr": 18.073136634740507,
+        "ssim": 0.9370362094415721
       },
       {
-        "image": "images/iphone/IMG_0957.jpg",
-        "psnr": 19.61516768324139,
-        "ssim": 0.616520492854559
+        "image": "images/camera_18586179__11.jpg",
+        "psnr": 34.39104870280599,
+        "ssim": 0.9877420349505535
       },
       {
-        "image": "images/iphone/IMG_0981.jpg",
-        "psnr": 19.748157784941142,
-        "ssim": 0.5967503020309123
+        "image": "images/camera_18586179__28.jpg",
+        "psnr": 35.66612795375137,
+        "ssim": 0.9861555390222835
       },
       {
-        "image": "images/nikon/DSC_3799.JPG",
-        "psnr": 18.73338227771815,
-        "ssim": 0.5383099309012619
+        "image": "images/camera_18586180__11.jpg",
+        "psnr": 32.38689180021443,
+        "ssim": 0.9870982505415496
       },
       {
-        "image": "images/nikon/DSC_3807.JPG",
-        "psnr": 12.517041632200957,
-        "ssim": 0.7471530767427454
+        "image": "images/camera_18586180__28.jpg",
+        "psnr": 29.70690438486527,
+        "ssim": 0.9797732640398106
       },
       {
-        "image": "images/nikon/DSC_3816.JPG",
-        "psnr": 13.499749426279736,
-        "ssim": 0.6458101051263526
+        "image": "images/camera_18586213__11.jpg",
+        "psnr": 28.392084243480163,
+        "ssim": 0.9733913693146466
       },
       {
-        "image": "images/nikon/DSC_3824.JPG",
-        "psnr": 11.54609373235536,
-        "ssim": 0.48256859278840314
-      },
-      {
-        "image": "images/nikon/DSC_3832.JPG",
-        "psnr": 18.371070853241044,
-        "ssim": 0.6779350478856351
-      },
-      {
-        "image": "images/nikon/DSC_3841.JPG",
-        "psnr": 15.040874816217888,
-        "ssim": 0.6509802753124552
-      },
-      {
-        "image": "images/nikon/DSC_3851.JPG",
-        "psnr": 10.794844127262248,
-        "ssim": 0.4546515614263602
-      },
-      {
-        "image": "images/nikon/DSC_3864.JPG",
-        "psnr": 11.414688140936054,
-        "ssim": 0.69180904705409
-      },
-      {
-        "image": "images/nikon/DSC_3875.JPG",
-        "psnr": 11.030705214311185,
-        "ssim": 0.487205965113682
-      },
-      {
-        "image": "images/oms/PA020763.jpg",
-        "psnr": 15.216678649221363,
-        "ssim": 0.6926313687648373
-      },
-      {
-        "image": "images/oms/PA020803.jpg",
-        "psnr": 19.50148730288911,
-        "ssim": 0.6647910730219033
-      },
-      {
-        "image": "images/oms/PA020843.jpg",
-        "psnr": 20.24282356813833,
-        "ssim": 0.6780587968984543
-      },
-      {
-        "image": "images/oms/PA020883.jpg",
-        "psnr": 23.41429344967012,
-        "ssim": 0.7538485363517565
-      },
-      {
-        "image": "images/oms/PA020923.jpg",
-        "psnr": 17.034026221827233,
-        "ssim": 0.556805475782857
-      },
-      {
-        "image": "images/oms/PA020963.jpg",
-        "psnr": 22.265454097612643,
-        "ssim": 0.701581936597576
-      },
-      {
-        "image": "images/oms/PA021013.jpg",
-        "psnr": 17.510886238058614,
-        "ssim": 0.6036564180375451
+        "image": "images/camera_18586213__28.jpg",
+        "psnr": 19.22150164428784,
+        "ssim": 0.9461429518214955
       }
     ]
   }

@@ -5,5 +5,5 @@ __pycache__/
 *.ply
 *.pt
 *.zip
-results/valiant_full/
-results/valiant_compact/
+results/stone_full/
+results/stone_compact/

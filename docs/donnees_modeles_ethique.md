@@ -1,8 +1,8 @@
 # Données, modèle et éthique
 
-## Valiant
+## Spécimen de roche OpsiClear
 
-Source : NVIDIA Corporation, [PhysicalAI NuRec PPISP](https://huggingface.co/datasets/nvidia/PhysicalAI-NuRec-PPISP), 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). La voiture est l'objet central d'une scène extérieure. Les illustrations dérivées créditent NVIDIA. Les JPEGs ne sont pas copiés dans Git. La préparation groupe les clichés voisins d'une même caméra selon leur horodatage EXIF (6 s) et leur centre optique (0,06 unité COLMAP). Le représentant est choisi selon la durée d'exposition parmi les JPEGs du groupe. Le manifeste conserve la composition des groupes. Les poses et la géométrie source proviennent du calcul SfM NVIDIA sur la séquence complète. Les points d'initialisation ont au moins trois observations dans l'ensemble d'entraînement, mais la mesure reste une évaluation de vues avec poses connues et SfM partagé.
+Source : El Hakie et al., [OpsiClear NGS](https://huggingface.co/datasets/OpsiClear/NGS), scan `stones/scan_20250416_093245`, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0). Sélection régulière de 15 vues par caméra sur six caméras. Deux vues par caméra sont réservées, soit 78 vues d'entraînement et 12 d'évaluation. La planche de contrôle montre un spécimen opaque et texturé, un fond clair simple et aucune personne visible. Les 90 photos et leurs références COLMAP sont les seules données téléchargées. Le manifeste enregistre les noms et les partitions. Les points d'initialisation sont observés au moins deux fois dans le sous-ensemble d'entraînement. Les poses et le nuage source sont fournis par l'auteur et ont été estimés sur le scan complet.
 
 ## ModelNet10
 
@@ -12,7 +12,7 @@ Source : Zhirong Wu et al., [3D ShapeNets / Princeton ModelNet](https://modelnet
 
 VAE conditionnel PyTorch, latent gaussien de 16 dimensions, surface voxelisée à 16³. L'entraînement minimise une perte de reconstruction binaire pondérée et une pénalité KL. Le décodeur échantillonne des formes par classe. Les formes ne sont pas des CAD utilisables pour la fabrication. Les petits éléments peuvent disparaître avec la voxelisation.
 
-Reconstruction Gaussian Splatting Brush v0.3.0, [outil amont et licence](https://github.com/ArthurBrussee/brush). La reconstruction représente aussi une partie de l'arrière-plan. Les reflets de la carrosserie, le verre et la variation d'exposition peuvent dégrader la cohérence entre vues. Le modèle compact utilise une limite de densification plus basse.
+Reconstruction Gaussian Splatting Brush v0.3.0, [outil amont et licence](https://github.com/ArthurBrussee/brush). La reconstruction représente aussi une partie de l'arrière-plan. Les ombres et la variation de teinte du fond peuvent dégrader la cohérence entre vues. Le modèle compact utilise une limite de densification plus basse et des harmoniques sphériques de degré 1 au lieu de 3.
 
 ## Relecture Qwen
 
