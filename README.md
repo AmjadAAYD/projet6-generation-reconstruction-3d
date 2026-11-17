@@ -2,11 +2,11 @@
 
 **Alexandre le Grand en Gaussian Splatting et génération de mobilier en voxels**
 
-[Vidéo de démonstration](demo/demonstration.mp4) · [Colab exécuté](https://colab.research.google.com/drive/1BDi79vROO19HbeyHB48lW2V9iLVWL5V8) · [Soutenance](report/Soutenance_10_min.md)
+[Télécharger la démonstration (MP4, 9 s)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/demonstration.mp4) · [Colab exécuté](https://colab.research.google.com/drive/1BDi79vROO19HbeyHB48lW2V9iLVWL5V8) · [Soutenance](report/Soutenance_10_min.md)
 
-![Le portrait dans la visionneuse 3DGS compacte](demo/Alexandre_apercu.png)
+![Aperçu animé du mouvement de caméra autour du modèle 3DGS compact](demo/demonstration.gif)
 
-*Rendu du modèle compact. Photographies de Daniel Pett, British Museum, CC BY-NC-SA 4.0.*
+*Trajectoire de caméra rendue avec le modèle compact. Photographies de Daniel Pett, British Museum, CC BY-NC-SA 4.0. [Capture fixe](demo/Alexandre_apercu.png).*
 
 ## Accès rapide
 
@@ -14,10 +14,10 @@
 | --- | --- |
 | Examiner les données | [57 photos originales](data/alexander/originals/) · [57 masques](data/alexander/masks/) · [53 images préparées](data/alexander/prepared/images/) |
 | Comprendre la provenance et le découpage | [Guide des données](data/alexander/README.md) · [Manifeste des fichiers](data/alexander/manifest.csv) |
-| Regarder la démonstration | [MP4 · caméra autour du portrait compact](demo/demonstration.mp4) |
-| Ouvrir la scène 3D | Télécharger [la visionneuse HTML autonome](demo/Alexandre_3D.html) avec le bouton **Download raw file**, puis ouvrir le fichier dans Chrome ou Edge. |
-| Télécharger le modèle ou voir les rendus | [Modèle compact PLY](results/alexander_compact/export_7000.ply) · [7 rendus d’évaluation](results/alexander_compact/eval_7000/) |
-| Relancer sur Colab | Télécharger [projet6_colab_inputs.zip](projet6_colab_inputs.zip) avec **Download raw file**, puis charger cette archive lorsque le [notebook Colab](https://colab.research.google.com/drive/1BDi79vROO19HbeyHB48lW2V9iLVWL5V8) la demande. |
+| Démonstration en MP4 | [Télécharger la démonstration (MP4, 9 s)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/demonstration.mp4) |
+| Ouvrir la scène 3D | [Télécharger la visionneuse hors ligne (ZIP)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/Alexandre_3D_offline.zip), extraire l’archive, puis ouvrir `Alexandre_3D.html` dans Chrome ou Edge. |
+| Télécharger le modèle ou voir les rendus | [Télécharger le modèle compact (PLY)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/export_7000.ply) · [7 rendus d’évaluation](results/alexander_compact/eval_7000/) |
+| Relancer sur Colab | [Télécharger les entrées Colab (ZIP)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/projet6_colab_inputs.zip), puis charger cette archive lorsque le [notebook Colab](https://colab.research.google.com/drive/1BDi79vROO19HbeyHB48lW2V9iLVWL5V8) la demande. |
 
 ## Sommaire
 
@@ -60,7 +60,7 @@ Les chiffres des pilotes décrivent des scènes et des protocoles différents. L
 - **Calibration.** Les photos et masques ont été réorientés ensemble. Une calibration locale pyCOLMAP sur les vues masquées a enregistré **53 vues sur 57**, avec **24 109 points SfM** et **0,43 pixel** d’erreur moyenne de reprojection au format de calibration. Quatre photos n’ont pas été enregistrées. Un essai auxiliaire de renforcement du contraste a été exploré, puis les résultats finaux ont utilisé la calibration de base.
 - **Préparation.** Correction de la distorsion, export à **800 px maximum**, conversion des poses en matrices caméra-vers-monde et extraction de **20 000 points initiaux**, chacun avec au moins deux observations d’entraînement et une erreur de reprojection inférieure à 2 pixels.
 - **Partition.** **46 vues d’entraînement et 7 vues d’évaluation**. Le SfM a utilisé l’ensemble des vues enregistrées. L’évaluation mesure la synthèse de vues connues et réservées au niveau de l’entraînement 3DGS.
-- **Fichiers.** [Guide des données](data/alexander/README.md) · [Manifeste et SHA-256](data/alexander/manifest.csv) · [Photos originales](data/alexander/originals/) · [Masques](data/alexander/masks/) · [Images préparées](data/alexander/prepared/images/) · [Détail du découpage](data/alexander/prepared/split.json) · [Poses train](data/alexander/prepared/transforms_train.json) · [Poses test](data/alexander/prepared/transforms_test.json) · [Nuage initial](data/alexander/prepared/init.ply).
+- **Fichiers.** [Guide des données](data/alexander/README.md) · [Manifeste et SHA-256](data/alexander/manifest.csv) · [Photos originales](data/alexander/originals/) · [Masques](data/alexander/masks/) · [Images préparées](data/alexander/prepared/images/) · [Détail du découpage](data/alexander/prepared/split.json) · [Poses train](data/alexander/prepared/transforms_train.json) · [Poses test](data/alexander/prepared/transforms_test.json) · [Télécharger le nuage initial (PLY)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/init.ply).
 
 ### Entraînement et résultats du portable
 
@@ -74,13 +74,13 @@ Les deux variantes ont été entraînées avec Brush v0.3.0 sous Windows, sur un
 | SSIM moyen | 0,916 | 0,907 |
 | Temps médian d’évaluation | 1,97 s | 1,48 s |
 
-Le fichier compact est **71,97 % plus petit**. Le test de vitesse comprend le démarrage, le chargement, un pas à taux négligeable, l’évaluation et l’export. Trois essais sont mesurés après un essai de chauffe par modèle. Les chiffres représentent ce protocole sur ce portable. Le modèle compact conserve le visage, les profils et les cheveux sculptés avec une légère baisse des scores. Les vues arrière plus sombres limitent la fidélité des détails, et le fond gris contribue aux scores sur image entière. [Métriques par vue](results/reconstruction_metrics.json) · [Temps bruts et protocole](results/evaluation_speed.json) · [Configuration](configs/experiment.json) · [PLY compact](results/alexander_compact/export_7000.ply)
+Le fichier compact est **71,97 % plus petit**. Le test de vitesse comprend le démarrage, le chargement, un pas à taux négligeable, l’évaluation et l’export. Trois essais sont mesurés après un essai de chauffe par modèle. Les chiffres représentent ce protocole sur ce portable. Le modèle compact conserve le visage, les profils et les cheveux sculptés avec une légère baisse des scores. Les vues arrière plus sombres limitent la fidélité des détails, et le fond gris contribue aux scores sur image entière. [Métriques par vue](results/reconstruction_metrics.json) · [Temps bruts et protocole](results/evaluation_speed.json) · [Configuration](configs/experiment.json) · [Télécharger le modèle compact (PLY)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/export_7000.ply)
 
 ### Démonstration
 
 La visionneuse locale ouvre le modèle compact sur une vue frontale cadrée, avec rotation, zoom et quatre angles calibrés. Elle a été vérifiée dans Chrome. Le **MP4 de 9 secondes** est un mouvement de caméra autour du modèle entraîné. La caméra virtuelle a rendu **60 nouvelles images**, ensuite encodées avec FFmpeg. Les entrées d’entraînement sont les JPEG du musée. La vidéo est une sortie du projet.
 
-[MP4 de démonstration](demo/demonstration.mp4) · [Visionneuse autonome](demo/Alexandre_3D.html) · [Construction de la visionneuse](demo/viewer/README.md) · [Rendus compacts](results/alexander_compact/eval_7000/)
+[Télécharger la démonstration (MP4, 9 s)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/demonstration.mp4) · [Télécharger la visionneuse hors ligne (ZIP)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/Alexandre_3D_offline.zip) · [Construction de la visionneuse](demo/viewer/README.md) · [Rendus compacts](results/alexander_compact/eval_7000/)
 
 ## 4. Génération de formes ModelNet10
 
@@ -105,7 +105,7 @@ Les trois entraînements ont été exécutés sur un **NVIDIA Tesla T4**. Le pre
 
 La VRAM totale utilisée est échantillonnée toutes les **200 ms**. Le premier run Colab a donné **25,57 dB / 0,933 SSIM** pour le standard et **22,78 dB / 0,909 SSIM** pour le compact sur les mêmes sept vues. Le PLY compact était **71,77 % plus petit** lors du premier run et **71,87 %** lors du rerun propre. Le pic observé reste inférieur à 12 Go.
 
-[Notebook exécuté](https://colab.research.google.com/drive/1BDi79vROO19HbeyHB48lW2V9iLVWL5V8) · [Notebook de reproduction](notebooks/06_colab.ipynb) · [Archive prête à charger](projet6_colab_inputs.zip) · [Mesures du premier run](results/colab_validation.json) · [Issue de validation sur GitHub](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/issues/1)
+[Notebook exécuté](https://colab.research.google.com/drive/1BDi79vROO19HbeyHB48lW2V9iLVWL5V8) · [Notebook de reproduction](notebooks/06_colab.ipynb) · [Télécharger les entrées Colab (ZIP)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/projet6_colab_inputs.zip) · [Mesures du premier run](results/colab_validation.json) · [Issue de validation sur GitHub](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/issues/1)
 
 ### Galerie et preuve d’exécution
 
@@ -132,8 +132,9 @@ La collection de **photos d’entrée et ses masques** est créditée en une seu
 | [Galerie de mobilier](results/voxels/generation.png) | Visualisation des échantillons de sortie du VAE de ce projet, entraîné sur les chaises et tables ModelNet10. |
 | [Capture Colab initiale](results/colab_validation.jpg) | Capture du notebook de ce projet après les trois premiers runs mesurés. |
 | [Capture Colab corrigée](results/colab_notebook_fixed.jpg) | Capture du résultat de **Run all** après remplacement des cellules de diagnostic. |
-| [Démonstration MP4](demo/demonstration.mp4) | 60 frames nouvelles rendues par la visionneuse avec le PLY compact. Encodage FFmpeg. Photos sources British Museum, CC BY-NC-SA 4.0. |
-| [Séquence des vues d’évaluation](demo/alexander.mp4) | Montage des rendus fixes du PLY compact sur les sept vues réservées par [le script vidéo](demo/create_video.py). |
+| [Télécharger la démonstration (MP4, 9 s)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/demonstration.mp4) | 60 frames nouvelles rendues par la visionneuse avec le PLY compact. Encodage FFmpeg. Photos sources British Museum, CC BY-NC-SA 4.0. |
+| [Aperçu animé dans le README](demo/demonstration.gif) | GIF encodé à partir du MP4 de démonstration. Il montre le même mouvement de caméra autour du modèle compact. |
+| [Télécharger la séquence des vues réservées (MP4)](https://github.com/AmjadAAYD/projet6-generation-reconstruction-3d/releases/download/v1.0.0/alexander.mp4) | Montage des rendus fixes du PLY compact sur les sept vues réservées par [le script vidéo](demo/create_video.py). |
 
 ## 7. Outils, code et reproduction
 
