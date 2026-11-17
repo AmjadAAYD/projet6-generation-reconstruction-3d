@@ -2,7 +2,7 @@
 
 ## Portrait d’Alexandre le Grand
 
-Photos et masques de Daniel Pett, British Museum, droits Trustees of the British Museum. Source : [BritishMuseumDH/alexanderTheGreat](https://github.com/BritishMuseumDH/alexanderTheGreat), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Les rendus dérivés du portrait sont distribués sous cette même licence. Les photos et le modèle de référence du musée restent hors du dépôt du projet.
+Photos et masques de Daniel Pett, British Museum, droits Trustees of the British Museum. Source : [BritishMuseumDH/alexanderTheGreat](https://github.com/BritishMuseumDH/alexanderTheGreat), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Les rendus dérivés du portrait sont distribués sous cette même licence. Les photos, les masques et les entrées préparées sont documentés dans le [guide des données](../data/alexander/README.md). Le modèle de référence du musée reste disponible dans le dépôt du British Museum.
 
 Les 57 images sont des photos réelles. Les masques officiels excluent les visiteurs, les autres œuvres et le décor de la galerie. Les masques sont mis dans la même orientation que les photos. Le fond gris uniforme est ajouté avant l'étalonnage COLMAP. Un seul modèle a enregistré 53 photos, dont 46 d'entraînement et 7 réservées. Les quatre vues non enregistrées sont exclues des expériences. Le SfM utilise toutes les vues enregistrées. L'initialisation de 3DGS retient des points ayant au moins deux observations dans les vues d'entraînement. Les scores mesurent donc le rendu de vues réservées dont les poses sont connues.
 

@@ -6,7 +6,14 @@ __pycache__/
 *.pt
 *.zip
 results/alexander_full/
-results/alexander_compact/
+results/alexander_compact/*
+!results/alexander_compact/eval_7000/
+!results/alexander_compact/export_7000.ply
 demo/Alexandre_3D.html
 demo/viewer/viewer.bundle.js
 node_modules/
+
+!data/alexander/prepared/init.ply
+!projet6_colab_inputs.zip
+!demo/Alexandre_3D.html
+report/Rapport_Projet6.pdf

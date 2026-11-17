@@ -10,4 +10,4 @@ npm --prefix demo/viewer run build
 python demo/viewer/build_viewer.py ../alexander_prepare results/alexander_compact/export_7000.ply demo/viewer/viewer.bundle.js demo/Alexandre_3D.html
 ```
 
-Ouvrir `demo/Alexandre_3D.html` en local. Le fichier est autonome et contient le poids du modèle, donc il est généré hors de Git. Les images du British Museum et les rendus dérivés sont sous CC BY-NC-SA 4.0. Les bibliothèques du visualiseur sont sous licence MIT.
+Ouvrir `demo/Alexandre_3D.html` en local. Le fichier autonome fourni dans le dépôt contient le poids du modèle compact. Les images du British Museum et les rendus dérivés sont sous CC BY-NC-SA 4.0. Les bibliothèques du visualiseur sont sous licence MIT.

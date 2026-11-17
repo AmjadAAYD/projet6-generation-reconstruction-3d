@@ -147,7 +147,7 @@ def main():
         section("Qwen local"),
         p("Le script Ollama envoie une planche des résultats au modèle Qwen installé sur le portable. Son commentaire sert à orienter l'inspection des rendus. Les mesures chiffrées sont calculées séparément par le script d'évaluation avec les photographies correspondantes."),
         section("Organisation du dépôt"),
-        p("Le README décrit l'installation et l'exécution. Les notebooks 01 à 05 couvrent les données, les références, les modèles, l'évaluation et la démonstration. Les scripts, configurations, manifestes et figures sont versionnables. Les maillages, les JPEG et les poids restent dans le dossier de travail local."),
+        p("Le README décrit l'installation et l'exécution. Les notebooks 01 à 05 couvrent les données, les références, les modèles, l'évaluation et la démonstration. Le dépôt contient les photos du portrait, les masques, le découpage, le modèle compact, la visionneuse et la vidéo. Le script de génération télécharge séparément les maillages ModelNet10."),
         section("Budget de calcul"),
         p("Les mesures des sections précédentes proviennent du portable. La validation Colab a reproduit les deux entraînements 3DGS et le VAE sur un NVIDIA Tesla T4. La mémoire totale utilisée sur le GPU a été échantillonnée toutes les 200 ms."),
         table([["Expérience Colab", "Pic VRAM (MiB)", "Durée (s)"],
