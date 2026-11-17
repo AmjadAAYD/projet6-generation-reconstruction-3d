@@ -72,6 +72,7 @@ def main():
     recon = load("reconstruction_metrics.json")["summary"]
     vox = load("voxels/metrics.json")
     speed = load("evaluation_speed.json")["median_seconds"]
+    colab = load("colab_validation.json")
     standard, compact = recon["full"], recon["compact"]
     stats = vox["statistics"]
     saved = recon["reduction_bytes_pct"]
@@ -148,7 +149,13 @@ def main():
         section("Organisation du dépôt"),
         p("Le README décrit l'installation et l'exécution. Les notebooks 01 à 05 couvrent les données, les références, les modèles, l'évaluation et la démonstration. Les scripts, configurations, manifestes et figures sont versionnables. Les maillages, les JPEG et les poids restent dans le dossier de travail local."),
         section("Budget de calcul"),
-        p("Les reconstructions ont été exécutées sous Windows sur une RTX 5070 Ti Laptop d'environ 12 Go de VRAM, avec un plafond de 800 px et un contrôle de la densification. Le VAE a été entraîné sur CPU. Le notebook 03 fournit un parcours Linux Colab/Kaggle. Ce parcours reste à vérifier dans un environnement distant disposant d'un GPU visible par Vulkan."),
+        p("Les mesures des sections précédentes proviennent du portable. La validation Colab a reproduit les deux entraînements 3DGS et le VAE sur un NVIDIA Tesla T4. La mémoire totale utilisée sur le GPU a été échantillonnée toutes les 200 ms."),
+        table([["Expérience Colab", "Pic VRAM (MiB)", "Durée (s)"],
+               *[[label, str(colab["vram"][key]["peak_mib"]),
+                  f"{colab['vram'][key]['seconds']:.1f}"]
+                 for key, label in (("compact", "3DGS compact"), ("full", "3DGS standard"),
+                                    ("voxels", "VAE en voxels"))]], [70 * mm, 50 * mm, 50 * mm]),
+        p("Le pic mesuré sur les trois exécutions respecte le budget de 12 Go. Le notebook 06 documente la reproduction. Les métriques Colab sont fournies séparément des résultats du portable."),
         PageBreak(),
         title("6. Limites, conclusion et références"),
         section("Limites"),

@@ -1,0 +1,61 @@
+{
+  "utc": "2026-11-17T11:18:50.336128+00:00",
+  "platform": "Google Colab",
+  "renderer": "Brush 0.3.0 (NVIDIA EGL Vulkan)",
+  "gpu": "Tesla T4",
+  "driver": "580.82.07",
+  "sampling_interval_ms": 200,
+  "vram": {
+    "compact": {
+      "peak_mib": 1017,
+      "seconds": 114.71267936599997,
+      "gpu": "Tesla T4",
+      "samples": 572
+    },
+    "full": {
+      "peak_mib": 1026,
+      "seconds": 119.17000568999998,
+      "gpu": "Tesla T4",
+      "samples": 594
+    },
+    "voxels": {
+      "peak_mib": 386,
+      "seconds": 48.91736735500001,
+      "gpu": "Tesla T4",
+      "samples": 244
+    }
+  },
+  "reconstruction": {
+    "full": {
+      "views": 7,
+      "gaussians": 41430,
+      "bytes": 9779030,
+      "psnr": 25.571411295533572,
+      "ssim": 0.9331670555735367
+    },
+    "compact": {
+      "views": 7,
+      "gaussians": 30000,
+      "bytes": 2760651,
+      "psnr": 22.780018397024712,
+      "ssim": 0.9088989231223673
+    },
+    "reduction_bytes_pct": 71.76968472333145
+  },
+  "voxels": {
+    "chair": {
+      "heldout_vae_iou": 0.5426087729099992,
+      "heldout_template_iou": 0.312844295584925,
+      "generated_mean_pairwise_iou": 0.17846623095727346,
+      "generated_mean_nearest_train_iou": 0.4357597117894042,
+      "generated_empty": 0
+    },
+    "table": {
+      "heldout_vae_iou": 0.6743231809754622,
+      "heldout_template_iou": 0.3317277323989017,
+      "generated_mean_pairwise_iou": 0.1168723709459177,
+      "generated_mean_nearest_train_iou": 0.4023094105397366,
+      "generated_empty": 0
+    }
+  }
+}
