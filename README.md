@@ -2,7 +2,7 @@
 
 **Un portrait du British Museum reconstruit en 3D et des formes de mobilier générées en voxels.**
 
-[Vidéo de démonstration · 9 s](demo/demonstration.mp4) · [Notebook Colab exécuté](https://colab.research.google.com/drive/1BDi79vROO19HbeyHB48lW2V9iLVWL5V8) · [Soutenance · 10 minutes](report/Soutenance_10_min.md)
+[Dossier complet](DOSSIER_PROJET.md) · [Vidéo de démonstration · 9 s](demo/demonstration.mp4) · [Notebook Colab exécuté](https://colab.research.google.com/drive/1BDi79vROO19HbeyHB48lW2V9iLVWL5V8) · [Soutenance · 10 minutes](report/Soutenance_10_min.md)
 
 ![Vue frontale du portrait d’Alexandre le Grand, affichée dans la visionneuse 3DGS compacte](demo/Alexandre_apercu.png)
 
